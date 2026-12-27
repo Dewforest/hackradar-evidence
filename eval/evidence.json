@@ -1,0 +1,178 @@
+{
+  "when": "2026-12-27T19:53:18+08:00",
+  "events": {
+    "future": {
+      "id": "future",
+      "name": "Future AGI Hacks",
+      "team": [
+        1,
+        4
+      ],
+      "hours": 12,
+      "tags": [
+        "Agent",
+        "Web"
+      ],
+      "register": "2026-12-31T23:59:00+05:30",
+      "submit": "2027-01-07T23:59:00+05:30",
+      "sources": [
+        {
+          "label": "FAQ · Spaces",
+          "url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+          "policy": "required",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 5
+          }
+        },
+        {
+          "label": "Participant guide · p. 1 / 4 / 6",
+          "url": "https://spaces.geekroom.co.in/images/programs/future-agi-hacks/participant-guide.pdf",
+          "policy": "bonus",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 3
+          }
+        }
+      ]
+    },
+    "sentry": {
+      "id": "sentry",
+      "name": "Sentry Agent Tracing",
+      "team": [
+        1,
+        4
+      ],
+      "hours": 6,
+      "tags": [
+        "Agent",
+        "Infra"
+      ],
+      "submit": "2026-12-27T23:59:00-08:00",
+      "sources": [
+        {
+          "label": "DEV · Challenge",
+          "url": "https://dev.to/challenges/sentry-2026-12-02",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 4
+          }
+        },
+        {
+          "label": "DEV · Eligibility",
+          "url": "https://dev.to/page/official-hackathon-rules",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 3
+          }
+        }
+      ]
+    },
+    "web": {
+      "id": "web",
+      "name": "Open Agentic Web",
+      "team": [
+        1,
+        null
+      ],
+      "hours": 18,
+      "tags": [
+        "Web",
+        "Agent"
+      ],
+      "submit": "2027-01-11T08:00:00-08:00",
+      "sources": [
+        {
+          "label": "Devpost · § 3–4",
+          "url": "https://cognizant-agenticweb.devpost.com/rules",
+          "review": {
+            "status": "unavailable",
+            "reason": "HTTP 403"
+          }
+        }
+      ]
+    },
+    "sglang": {
+      "id": "sglang",
+      "name": "Build on SGLang",
+      "team": [
+        3,
+        5
+      ],
+      "hours": 20,
+      "tags": [
+        "Infra",
+        "Agent"
+      ],
+      "register": "2027-01-05T00:00:00+08:00",
+      "submit": "2027-01-16T00:00:00+08:00",
+      "start": "2027-01-11T00:00:00+08:00",
+      "sources": [
+        {
+          "label": "Datawhale · 赛程",
+          "url": "https://zero-to-sglang.datawhale.cc/ch/hackathon/",
+          "registration": "2027-01-05T00:00:00+08:00",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 4
+          }
+        },
+        {
+          "label": "ModelScope · 报名页",
+          "url": "https://www.modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B",
+          "registration": "2027-01-04T16:00:00+08:00",
+          "review": {
+            "status": "changed",
+            "missing": [
+              0
+            ],
+            "total": 2
+          }
+        },
+        {
+          "label": "Datawhale · 规则",
+          "url": "https://zero-to-sglang.datawhale.cc/ch/hackathon/rules",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 3
+          }
+        }
+      ]
+    },
+    "virtax": {
+      "id": "virtax",
+      "name": "Virtax Holiday Hackathon",
+      "team": [
+        1,
+        4
+      ],
+      "hours": 22,
+      "tags": [
+        "Infra"
+      ],
+      "kvm": true,
+      "submit": "2027-01-02T23:59:00+01:00",
+      "sources": [
+        {
+          "label": "virtax · Rules & FAQ",
+          "url": "https://virtax.dev/hackathon/",
+          "review": {
+            "status": "matched",
+            "missing": [],
+            "total": 4
+          }
+        }
+      ]
+    }
+  },
+  "notes": {
+    "G1–G4": "Simulated timezone conflict, preserved from an early misreading. The 16:00 listing was interpreted as +08:00 here only to test contradictory cutoffs. This is NOT current registration advice. 16:00 UTC on Jan 4 equals midnight in Beijing on Jan 5. See G5.",
+    "S4": "Explicit fault injection. Remove every source from the normally supported Sentry event."
+  }
+}

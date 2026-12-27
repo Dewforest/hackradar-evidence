@@ -1,0 +1,20 @@
+[
+  {"id":"P1","title":"Three public sources, no confirmation","sample":0,"model":true,"targets":["16","Main track"],"state":"review","part":"register","deadline":"2026-12-30T04:59:00.000Z"},
+  {"id":"P2","title":"Same evidence, conditions confirmed","sample":0,"model":true,"confirmed":true,"state":"fit","part":"register","deadline":"2026-12-30T04:59:00.000Z"},
+  {"id":"P3","title":"Already registered for Stage 1","sample":0,"model":true,"confirmed":true,"registered":true,"state":"fit","part":"submit","deadline":"2027-01-30T04:59:00.000Z"},
+  {"id":"P4","title":"Solo applicant, minimum two","sample":1,"state":"team","part":"register","deadline":"2027-01-05T22:59:00.000Z"},
+  {"id":"P5","title":"Paris winter time, two builders","sample":1,"team":2,"state":"fit","part":"register","deadline":"2027-01-05T22:59:00.000Z"},
+  {"id":"P6","title":"Age and prize residency, no dates","sample":3,"model":true,"targets":["18","Australia"],"state":"missing","part":null,"deadline":null},
+  {"id":"X1","title":"One hour discrepancy","sample":2,"team":2,"state":"conflict","issue":"registerConflict","part":null,"deadline":null},
+  {"id":"X2","title":"Two time zones, one signup cutoff","texts":["Teams of 2 to 4. Registration closes 2027-01-04 16:00 UTC. Submit by 2027-01-08 17:00 UTC.","报名截止 2027-01-05 00:00 UTC+08:00"],"team":2,"state":"fit","part":"register","deadline":"2027-01-04T16:00:00.000Z"},
+  {"id":"X3","title":"Ambiguous IST label","texts":["Solo allowed. Register by 2027-01-02 19:00 IST. Submit by 2027-01-03 16:00 UTC."],"state":"missing","issue":"time","part":null,"deadline":null},
+  {"id":"X4","title":"Two incompatible team sizes","texts":["Teams of 1 to 3. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT.","Teams of 2 to 5."],"state":"conflict","issue":"teamConflict","part":null,"deadline":null},
+  {"id":"X5","title":"Fabricated model deadline","texts":["Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."],"claims":[{"source":1,"field":"submit","quote":"Submit by 2027-01-05 12:30 GMT."}],"reject":1,"issue":"model","state":"missing","part":null,"deadline":null},
+  {"id":"X6","title":"Unsupported AI role for an exact quote","texts":["Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."],"claims":[{"source":1,"field":"register","quote":"Submit by 2027-01-04 12:30 GMT."}],"reject":1,"issue":"model","state":"missing","part":null,"deadline":null},
+  {"id":"X7","title":"One second past signup","texts":["允许单人参赛。报名截止 2026年12月27日 19:59:59 北京时间。提交截止 2027年1月5日 16:00 北京时间。"],"state":"late","part":"register","deadline":"2026-12-27T11:59:59.000Z"},
+  {"id":"X8","title":"Unfamiliar role requires human sign-off","texts":["Solo allowed.\nEnrollment freezes 2027-01-02 19:00 GMT.\nSubmit by 2027-01-04 12:30 GMT."],"claims":[{"source":1,"field":"register","quote":"Enrollment freezes 2027-01-02 19:00 GMT."}],"state":"review","part":null,"deadline":null},
+  {"id":"X9","title":"After accepting the proposed role","texts":["Solo allowed.\nEnrollment freezes 2027-01-02 19:00 GMT.\nSubmit by 2027-01-04 12:30 GMT."],"claims":[{"source":1,"field":"register","quote":"Enrollment freezes 2027-01-02 19:00 GMT."}],"confirmed":true,"state":"fit","part":"register","deadline":"2027-01-02T19:00:00.000Z"},
+  {"id":"X10","title":"Conflicting submission cutoffs","texts":["Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT.","Submit by 2027-01-04 13:30 GMT."],"state":"conflict","issue":"submitConflict","part":null,"deadline":null},
+  {"id":"X11","title":"Source removed","texts":[],"state":"missing","issue":"submit","part":null,"deadline":null},
+  {"id":"X12","title":"Build would exceed available hours","texts":["Teams of 1 to 3. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."],"hours":3,"state":"tight","part":"register","deadline":"2027-01-02T19:00:00.000Z"}
+]

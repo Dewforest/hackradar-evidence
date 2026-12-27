@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HackRadar · Decision replay</title>
+<style>
+:root{--green:#12372e;--secondary:#536961;--accent:#cdf886;--line:#dce3da;--paper:#f5f6f2;--good:#146445;--amber:#954618;--mono:"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--green);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1410px;margin:auto;padding:0 4.2vw 34px}
+h1,h2,h3,p{margin:0}
+header,.row,.actions,.actions button,.brand,.detail,.case,.casehead,.numbers,.metric .row,.spanrow,.dotline,.pair{display:flex;align-items:center}
+header,.row,.detail,.pair{justify-content:space-between;gap:12px}
+header{height:66px;border-bottom:1px solid var(--line)}
+.brand{gap:10px;font-size:20px;font-weight:720;letter-spacing:-.6px}
+.brand svg{color:var(--green);width:31px}
+.brand small{margin-left:4px;padding-left:14px;border-left:1px solid #c4cfc7;color:var(--secondary);font-size:14px;font-weight:500;letter-spacing:0}
+.dotline{gap:7px;color:var(--secondary);font-size:13px}
+.dotline:before,.bead{display:inline-block;content:"";background:#1c774f;width:7px;height:7px;border-radius:100%}
+.hero{padding:22px 0 19px;align-items:flex-end}
+h1{font-weight:675;letter-spacing:-1.45px;font-size:clamp(26px,2.9vw,40px);line-height:1.12}
+.hero p{margin-top:7px;color:var(--secondary);font-size:14px}
+button{font:inherit;cursor:pointer;color:inherit;border:0;background:none;text-align:left;padding:0}
+button:focus-visible,summary:focus-visible{outline:3px solid #72ab38;outline-offset:-2px}
+.actions{gap:8px;flex-shrink:0}
+.actions button,.mini{font-size:13px;font-weight:610;border:1px solid #c6d1c6;border-radius:24px;padding:9px 15px;background:white}
+.actions button:hover,.mini:hover{background:#e5ecd9}
+.actions button.cta,.actions button.chosen,.mini.chosen{background:var(--green);color:white;border-color:var(--green)}
+.numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--green);color:#fff;border-radius:17px;overflow:hidden;margin-bottom:17px}
+.metric{padding:19px 24px}
+.metric+.metric{border-left:1px solid #34574e}
+.metric strong{font-size:30px;letter-spacing:-1px;font-weight:610;line-height:1.05}
+.metric small{font-size:15px;color:#bbcdc6;font-weight:510}
+.metric span{font-size:14px;font-weight:550}
+.track{height:6px;margin:14px 0 10px;border-radius:9px;background:#33594c}
+.track i{display:block;background:#a2b8ae;height:100%;border-radius:9px}
+.metric:last-child i{background:var(--accent)}
+.metric:last-child strong{color:var(--accent)}
+.metric p{font-size:12px;color:#cbdbd2}
+.grid{display:grid;grid-template-columns:1fr 1.06fr;gap:17px;align-items:start}
+section{background:white;border-radius:16px;border:1px solid var(--line);overflow:hidden;min-width:0}
+.head{padding:16px 19px}
+h2{font-size:18px;font-weight:650;letter-spacing:-.4px}h3{font-size:15px;font-weight:620}
+.sub,.note{font-size:13px;color:var(--secondary)}
+.badge{background:#eaf2e6;border-radius:6px;padding:4px 9px;font-size:12px;font-weight:550;white-space:nowrap}
+.casehead,.case{display:grid;grid-template-columns:34px 1fr 13% 13%;gap:8px;align-items:center}
+.casehead{font-weight:550;font-size:12px;color:var(--secondary);background:var(--paper);padding:8px 18px}
+.casehead>*:nth-last-child(-n+2),.case>*:nth-last-child(-n+2){text-align:center}
+.cases{max-height:423px;overflow:auto;scrollbar-width:thin;scrollbar-color:#bbcbbf #fff}
+.case{font-size:13px;border-bottom:1px solid #edf0eb;padding:11px 18px;width:100%;transition:background .18s}
+.case:hover{background:#f3f7ef}
+.case.active{background:#e9f8d1;box-shadow:inset 4px 0 0 #216147}
+.case .id,.traceid{font-family:var(--mono);font-size:11px;color:var(--secondary)}
+.case b,.case small{display:block}
+.case b{font-size:13px;font-weight:600}
+.case small{font-size:12px;color:var(--secondary);line-height:1.37}
+.pill{display:inline-block;font-size:12px;padding:3px 8px;border-radius:6px;background:#e7f3ea;color:var(--good);font-weight:580}
+.pill.miss{background:#ffeddc;color:var(--amber)}
+.casesnote{padding:13px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--secondary)}
+#trace{padding:19px 21px}
+#trace .head{padding:0}
+#trace h2{margin-top:8px;font-size:21px;letter-spacing:-.6px;line-height:1.25}
+.profile{padding:8px 0;color:var(--secondary);font-size:13px}
+.reason{padding:13px 15px;border-radius:11px;background:#f0f5ed;margin:7px 0 16px;font-size:13px;color:#29473d}
+.reason strong{display:block;margin-bottom:3px;font-size:14px;color:var(--green)}
+.reason.issue{background:#fff3e6}
+.traceid{font-size:10px;overflow-wrap:anywhere}
+.tracehead{margin:10px 0 8px}
+.spanrow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr) auto;gap:10px;font-size:13px}
+.spanrow b{font-weight:550}
+.spanrow code{font:11px var(--mono);color:var(--secondary);text-align:right}
+.spanrow .path{height:6px;background:var(--paper);border-radius:5px;position:relative}
+.path i{border-radius:4px;background:#6fa288;position:absolute;min-width:2px;height:100%;right:auto}
+.spanrow .path.root i{background:var(--green)}
+.spanrow .path.llm i{background:#94c740}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details.item{border-top:1px solid #edf0eb}
+.item summary{padding:8px 0}
+.item summary:hover{background:#f6f9f4}
+.item b:before{content:"›";display:inline-block;margin-right:7px;font-size:15px;color:#578171;line-height:1}
+.item[open] b:before{transform:rotate(90deg)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.6 var(--mono);background:var(--paper);padding:12px;border-radius:8px;margin:0 0 9px}
+.mark{font-size:12px;color:var(--good);font-weight:600;margin-bottom:6px}
+.meta{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.meta summary{font-size:13px;font-weight:600}
+.meta summary:after{content:"+";float:right}
+.meta[open] summary:after{content:"–"}
+.meta p{padding:7px 0 0;font-size:13px;color:var(--secondary)}
+.mini{padding:5px 10px;font-size:12px;flex-shrink:0}
+#method{margin-top:19px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#method p{margin-top:5px}
+#method>div{min-width:0}
+footer{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--secondary);overflow-wrap:anywhere}
+@media(min-width:1500px){main{padding:0 48px 36px}}
+@media(max-width:1000px){main{padding:0 20px 30px}.metric{padding:16px}.metric span{font-size:13px}.metric strong{font-size:25px}.hero{align-items:flex-start;flex-direction:column}.case,.casehead{padding-left:12px;padding-right:12px;grid-template-columns:25px 1fr 50px 50px}.grid{grid-template-columns:1fr 1.08fr}#trace{padding:15px}.spanrow{gap:6px;font-size:12px}.case .pill{font-size:11px}}
+@media(max-width:780px){main{padding:0 14px 24px}.brand small{display:none}.dotline{font-size:11px}.grid,#method{grid-template-columns:1fr}.cases{max-height:222px}.metric{padding:12px}.metric .row{display:block}.metric span{display:block;min-height:38px}.metric p{font-size:11px}.metric strong{font-size:23px}.metric small{font-size:12px}.metric .track{margin:8px 0}.numbers{align-items:stretch}.hero{padding:17px 0}.actions button{padding:8px 12px}.tracehead{align-items:flex-start;flex-direction:column;gap:2px}.head{padding:13px}.profile{font-size:12px}.case{padding-block:8px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#12372e"/><circle cx="16" cy="16" r="10.5" stroke="#cdf886" stroke-opacity=".6"/><circle cx="16" cy="16" r="5.6" stroke="#cdf886" stroke-opacity=".6"/><path d="M16 16 25 7" stroke="#cdf886" stroke-width="1.8"/><circle cx="16" cy="16" r="2" fill="#cdf886"/></svg> HackRadar <small>Decision replay</small></div>
+<div class="dotline">Future AGI · local evaluation</div></header>
+<div class="hero row"><div><h1>Is this a fit for the builder?</h1><p id="intro"></p></div>
+<div class="actions"><button data-case="F1">Trace a decision</button><button data-case="S4">See the fix ↗</button></div></div>
+<div class="numbers" id="numbers"></div>
+<div class="grid"><section><div class="row head"><h2>Test cases</h2><span class="sub">Fit decision · 1 point each</span></div>
+<div class="casehead"><span>ID</span><span>Scenario</span><span>Baseline</span><span>Current</span></div>
+<div id="cases" class="cases"></div><div class="casesnote">A hit means the fit decision matches the expected label. Select a row to inspect the evidence and trace.</div>
+</section><section id="trace" aria-live="polite"></section></div>
+<div id="method"><div><h3>How the comparison works</h3><p id="methodbody" class="note"></p></div><div><h3>What this test covers</h3><p id="limitations" class="note"></p></div></div>
+<footer id="footer"></footer>
+</main>
+<script>
+const data=/*RUN_DATA*/;
+const $=id=>document.getElementById(id)
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const asJSON=value=>'<pre>'+esc(JSON.stringify(value,null,2))+'</pre>'
+const badge=(ok,label=ok?'Hit':'Miss')=>'<span class="pill '+(ok?'':'miss')+'">'+esc(label)+'</span>'
+const clock=v=>v.slice(0,16).replace('T',' ')
+const label={fit:'Profile fits',large:'Team too large',team:'Find teammates',late:'Registration closed',tight:'Tight schedule',closed:'Submissions closed',kvm:'KVM needed',check:'Check rules',window:'Check deadline'}
+const rows=data.rows, n=rows.length, positives=rows.filter(r=>r.case.expected==='fit').length
+const events=data.evidence.events
+const pct=v=>Number((100*v).toFixed(1))+'%'
+const formatMS=n=>n>=1000?(n/1000).toFixed(2)+' s':(n>=1?n.toFixed(2):n.toFixed(3))+' ms'
+const simulated=r=>/^G[1-4]$/.test(r.case.id)
+function metric(name,[value,total],caption){
+ return '<div class="metric"><div class="row"><span>'+name+'</span><strong>'+value+'<small> / '+total+'</small></strong></div><div class="track"><i style="width:'+pct(value/total)+'"></i></div><p>'+caption+'</p></div>'
+}
+$('intro').textContent=n+' fixed scenarios across '+Object.keys(events).length+' events. Each asks whether the profile clears the first screen.'
+$('numbers').innerHTML=metric('Submission deadline only',data.scores.baseline,'Any open submission counts as a fit')+
+ metric('Before the fix',data.before.scores.fit,'An empty source list passed verification')+
+ metric('HackRadar · current',data.scores.fit,'Evidence required for a positive match')
+$('cases').innerHTML=rows.map(({case:c,scores})=>'<button class="case" data-case="'+esc(c.id)+'"><span class="id">'+esc(c.id)+'</span><span><b>'+esc(events[c.event].name)+(c.id.startsWith('G')?' · simulated':'')+'</b><small>'+esc(c.title)+'</small></span><span>'+badge(scores.baseline)+'</span><span>'+badge(scores.fit)+'</span></button>').join('')
+$('methodbody').textContent='Future AGI local equals compares both methods with the same hand-labelled fit / hold decisions. The set contains '+positives+' fits and '+(n-positives)+' holds. Always holding would score '+(n-positives)+'/'+n+'. We separately checked the detailed state ('+data.scores.state.join('/')+'), conflict type ('+data.scores.conflict.join('/')+'), deadline type ('+data.scores.part.join('/')+') and six cutoff times ('+data.scores.deadline.join('/')+').'
+$('limitations').innerHTML='These are designed edge cases. They do not estimate performance on new events or judge the generated proposal. A fit covers profile constraints only. G1–G4 simulate an early timezone misread. S4 removes all sources. <button class="mini" data-case="G5">G5 · UTC check ↗</button>'
+$('footer').textContent='Evidence frozen '+clock(data.evidence.when)+' UTC+8   ·   Run captured '+clock(data.captured)+' UTC+8   ·   ai-evaluation '+data.versions['ai-evaluation']+'   ·   fi-instrumentation-otel '+data.versions['fi-instrumentation-otel']+'   ·   Engine '+data.engine_sha256.slice(0,12)
+function explanation(r,before){
+ const c=r.case
+ if(c.id==='S4')return before?'No sources were attached. JavaScript every() returned true on the empty array, so this version incorrectly marked the entry as a fit.':'We removed all evidence from the Sentry fixture. The fix requires at least one source before verification can pass. Compare both recorded runs below.'
+ if(c.id==='G5')return 'Jan 4 at 16:00 UTC and Jan 5 at 00:00 Beijing time are one instant. The two deadlines agree. The page check is still inconclusive, so the profile stays on hold. This extra test is outside the 16-case score.'
+ if(simulated(r))return 'Simulated timezone error. An early snapshot treated 16:00 UTC as local time, creating a false eight-hour gap. Use G5 to see the corrected conversion. These test dates are not registration advice.'
+ if(c.event==='future')return 'The FAQ requires Future AGI. The guide describes tracing and evaluation as a bonus. A fit still carries a policy warning. Use both features and confirm the requirement.'
+ if(c.id==='W1')return 'The saved rules check received HTTP 403. A missing source prevents a positive recommendation.'
+ if(c.event==='virtax')return 'The event requires access to a Linux server with KVM. This test checks the self-reported host constraint.'
+ return 'The estimated build takes six hours. We compare the saved submission instant against the test clock and the available project hours.'
+}
+function spanDetails(span,root){
+ const start=Number(BigInt(span.start_ns)-BigInt(root.start_ns))/1e6
+ const offset=Math.min(99.6,100*start/root.ms),width=Math.min(100-offset,100*span.ms/root.ms)
+ const kind=span.attributes['gen_ai.span.kind']
+ const style=span===root?'root':kind==='LLM'?'llm':''
+ const pre=span===root?'':'&nbsp;&nbsp;'
+ return '<details class="item"><summary><div class="spanrow"><b>'+pre+esc(span.name)+'</b><span class="path '+style+'"><i style="width:'+width+'%;left:'+offset+'%"></i></span><code>'+formatMS(span.ms)+'</code></div></summary>'+asJSON(span)+'</details>'
+}
+function show(id,before=false){
+ const row=rows.find(r=>r.case.id===id) || (id==='G5'?data.timezone:rows[0])
+ const r=before?data.before.regression:row
+ const c=r.case,a=r.actual,e=events[c.event],s=r.trace,root=s[0],expected=c.expected
+ const primary=s.filter(x=>x.parent===root.span_id||x===root)
+ const graders=s.filter(x=>x.name==='eval.equals')
+ const exact=Object.entries(r.scores).filter(([k])=>k!=='baseline')
+ const info=Object.entries(r.scores).map(([key,value],index)=>'<h3>'+esc(key)+' · '+value+'/1</h3>'+asJSON(graders[index])).join('')
+ const note=c.id==='S4'?'Injected empty evidence':simulated(r)?'Synthetic cutoff conflict':c.id==='G5'?'Separate regression':a.conflict==='tool'?'Tool policy conflict':a.verified?'Source phrases matched':'Source review needed'
+ const plan=r.plan?'<details class="meta"><summary>Codex proposal · '+esc(r.plan.en.title)+'</summary><p>Generated idea only. This text was excluded from scoring.</p>'+asJSON(r.plan.en)+'</details>':''
+ const buttons=c.id==='S4'?'<div class="row" style="margin:0 0 14px"><button class="mini '+(before?'chosen':'')+'" id="old">Before · '+esc(data.before.regression.actual.state)+'</button><button class="mini '+(!before?'chosen':'')+'" id="new">Current · '+esc(row.actual.state)+'</button></div>':simulated(r)?'<button class="mini" data-case="G5">Check UTC equivalence ↗</button>':''
+ $('trace').innerHTML='<div class="head"><div class="row"><span class="badge">'+esc(c.id+'  ·  '+e.name)+'</span>'+badge(r.scores.state,r.scores.state?'State matched':'State missed')+'</div><h2>'+esc(c.title)+'</h2></div>'+
+ '<div class="profile">'+clock(r.clock)+' UTC+8 · '+r.profile.team+(r.profile.team===1?' person':' people')+' · '+r.profile.hours+' h budget'+(r.registered?' · Registered':'')+'</div>'+
+ '<div class="row"><h3>'+esc(label[a.state])+'</h3><span class="sub">Expected '+esc(c.expected)+' · Got '+esc(a.state)+'</span></div>'+
+ '<div class="reason '+(c.id==='S4'||simulated(r)?'issue':'')+'"><strong>'+esc(note)+'</strong>'+esc(explanation(r,before))+'</div>'+buttons+
+ '<div class="row tracehead"><h3>Local trace · '+s.length+' spans</h3><span class="traceid">'+esc(root.trace_id)+'</span></div>'+
+ primary.map(child=>spanDetails(child,root)).join('')+
+ '<div class="mark">'+exact.filter(([,v])=>v).length+' / '+exact.length+' engine checks passed · Baseline '+r.scores.baseline+'/1</div>'+
+ '<details class="meta"><summary>Inspect '+graders.length+' raw equals scores</summary><p>Each evaluation span below corresponds to one scored field, in execution order.</p>'+info+'</details>'+plan+
+ '<details class="meta"><summary>Decision input &amp; output</summary>'+asJSON({clock:r.clock,profile:r.profile,registered:r.registered,expected:c,result:a})+'</details>'
+ if(c.id==='S4'){
+  $('old').onclick=()=>show('S4',true)
+  $('new').onclick=()=>show('S4')
+ }
+ for(const b of document.querySelectorAll('button[data-case]')){
+  const active=b.dataset.case===c.id
+  b.classList.toggle(b.classList.contains('case')?'active':'chosen',active)
+  b.setAttribute('aria-pressed',String(active))
+ }
+ const active=document.querySelector('.case.active')
+ if(active){
+   const list=$('cases'),rect=active.getBoundingClientRect(),box=list.getBoundingClientRect()
+   if(rect.top<box.top || rect.bottom>box.bottom)list.scrollTop+=rect.top-box.top-box.height/2+rect.height/2
+ }
+}
+document.addEventListener('click',e=>{
+ const node=e.target.closest('[data-case]')
+ if(!node)return
+ const id=node.dataset.case
+ if(location.hash==='#'+id)show(id)
+ else location.hash=id
+ if(innerWidth<=780)$('trace').scrollIntoView({block:'start'})
+})
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)))
+show(location.hash.slice(1))
+</script>
+</body>
+</html>

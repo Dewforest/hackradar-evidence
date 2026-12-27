@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>HackRadar · Evidence intake traces</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#12372e;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(1150px,93%);margin:0 auto 45px}
+header,.line,.top,nav button,.stat,.pills{display:flex;justify-content:space-between;align-items:center;gap:14px}
+header{margin:20px 0}b.brand{font-size:22px;letter-spacing:-.7px}header small{font-size:13px;color:#546659}a{color:#185345;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:32px;letter-spacing:-1px}h2{font-size:23px;letter-spacing:-.65px}h3{font-weight:650;font-size:16px}
+.hero{background:#12372e;color:white;padding:23px 28px;border-radius:19px}.hero p{font-size:14px;color:#dbe8db;margin-top:7px}
+.k{font-weight:650;font-size:11px;letter-spacing:1.15px;text-transform:uppercase;color:#5d7466}.hero .k,.stat b{color:#cdf886}
+.stat{gap:24px;white-space:nowrap}.stat span{font-size:12px;color:#c4d6cb}.stat b{display:block;font-size:26px;letter-spacing:-.7px}
+.grid{display:grid;grid-template-columns:325px minmax(0,1fr);align-items:start;gap:18px;margin-top:18px}
+nav,article{background:white;border:1px solid #dce3dd;border-radius:16px}nav{padding:14px 10px}nav .k{margin:4px 8px 9px}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:transparent;text-align:left}nav button{padding:9px 9px;font-size:13px;width:100%;border-radius:9px;gap:9px}
+nav button span:nth-child(2){flex:1}nav button.active{background:#e7f6d7;font-weight:600}nav button:hover{background:#eef5e8}
+article{padding:21px 24px;min-width:0}article p,footer{font-size:13px;color:#526b5c}article h2{margin:5px 0}
+.pass,.fail,.pill{padding:3px 7px;border-radius:6px;font:600 11px/1.4 ui-monospace,monospace;white-space:nowrap}
+.pass{background:#edf6e9;color:#246c43}.fail{background:#fff0df;color:#86372c}.pill{background:#ebf0ee;color:#315943}
+.pills{justify-content:start;gap:6px;flex-wrap:wrap;margin:10px 0}
+.compare{margin:14px 0;border-radius:10px;padding:14px 15px;background:#f0f5e8}.compare b{display:block;font-size:14px;margin-bottom:4px}.compare p{color:#37543d}
+.line{margin-top:11px}summary{cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 0;font-size:13px}
+summary::before{content:"+";font:15px ui-monospace,monospace;color:#446550}details[open] summary::before{content:"−"}
+details{border-top:1px solid #e6ebe4}summary small{margin-left:auto;color:#63796a;white-space:nowrap}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f3;padding:12px;margin:0 0 10px;font:12px/1.55 ui-monospace,monospace}
+.trace{font:11px ui-monospace,monospace;margin:5px 0 8px;color:#64796b;overflow-wrap:anywhere}
+footer{margin-top:15px}footer a{margin-right:18px}#raw{margin-top:16px}
+@media(max-width:910px){.grid{grid-template-columns:1fr}nav{max-height:193px;overflow-y:auto}.top,header{flex-wrap:wrap}.hero{padding:18px}.stat{gap:15px}h1{font-size:26px}article{padding:16px}.stat b{font-size:23px}summary,.line{flex-wrap:wrap;gap:5px}summary small{margin-left:0}}
+</style></head>
+<body><main>
+<header><b class="brand">HackRadar <small> &nbsp; / &nbsp; Evidence intake</small></b><small>Future AGI SDK &nbsp; • &nbsp; In-memory traces &nbsp; • &nbsp; Local equals</small></header>
+<div class="hero"><div class="top"><div><div class="k">Research &amp; knowledge work</div><h1>What did the agent miss?</h1></div><div class="stat" id="stats"></div></div>
+<p>Six profile checks on excerpts from three public events. Twelve synthetic probes test ambiguity, conflicting sources and faulty model claims.</p></div>
+<div class="grid"><nav id="cases"></nav><article id="case"></article></div>
+<footer><b>Scope.</b> Hand-labelled cutoff and decision checks on selected excerpts, with a fixed clock. Matching a quote verifies its location. Human review still matters for meaning and eligibility. CLI timings include the local process. Synthetic inputs simulate possible errors. This is a local trace viewer.<br><br>
+<a href="intake-results.json">Raw spans and scores</a><a href="report.html">Original 16-case suite</a><a href="../index.html?lang=en#check">Try the checker</a></footer>
+</main><script>
+const data=/*RUN_DATA*/
+const el=id=>document.getElementById(id)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const ms=t=>t>1000?(t/1000).toFixed(2)+' s':t.toFixed(2)+' ms'
+const badge=(text,ok)=>'<span class="'+(ok?'pass':'fail')+'">'+esc(text)+'</span>'
+const rows=data.rows
+const n=rows.reduce((n,r)=>n+Object.keys(r.scores).length,0)
+el('stats').innerHTML='<span><b>'+data.passed+'/'+rows.length+'</b>Cases passed</span><span><b>'+n+'</b>Local checks</span><span><b>'+rows.filter(r=>r.mode==='Live Codex CLI').length+'</b>CLI calls</span>'
+function render(){
+ const r=rows.find(r=>r.case.id===location.hash.slice(1))||rows.find(r=>r.case.id==='P6')
+ el('cases').innerHTML='<div class="k">Select a recorded run</div>'+rows.map(x=>{
+  const ok=Object.values(x.scores).every(Boolean)
+  return '<button data-case="'+x.case.id+'" class="'+(r===x?'active':'')+'"><span class="pill">'+x.case.id+'</span><span>'+esc(x.case.title)+'</span>'+badge(ok?'✓':'×',ok)+'</button>'
+ }).join('')
+ const c=r.case,a=r.actual,l=r.local,event=data.samples[c.sample],t=r.trace
+ const expected=c.state+(c.part?' · '+c.part:'')
+ const actual=a.state+(a.part?' · '+a.part:'')
+ const detail=c.targets?
+  '<b>Condition excerpts found &nbsp; • &nbsp; Rules '+l.target_hits.length+'/'+c.targets.length+' &nbsp; → &nbsp; With Codex '+a.target_hits.length+'/'+c.targets.length+'</b><p>'+
+  (c.id==='P6'?'The probe looks for age and Australian residence in prize-related conditions. The excerpt lacks deadlines. The agent must still hold the decision.':'We check for the age floor and the prize track. A participant must confirm the conditions before a positive result.')+'</p>':
+  '<b>Expected '+esc(expected)+' &nbsp; → &nbsp; Observed '+esc(actual)+'</b><p>'+esc(a.deadline||a.issues.join(' · ')||'No actionable deadline until confirmation.')+'</p>'
+ const links=(event?.urls||[]).filter(Boolean).map((u,i)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">S'+(i+1)+'</a>').join(' · ')
+ const spans=t.map(s=>{
+  let level=0,p=s.parent
+  while(p){level++;p=t.find(x=>x.span_id===p)?.parent}
+  return '<details style="margin-left:'+level*15+'px"><summary><span class="pill">'+esc(s.attributes['gen_ai.span.kind']||s.status)+'</span>'+esc(s.name)+'<small>'+ms(s.ms)+'</small></summary><pre>'+esc(JSON.stringify(s,null,2))+'</pre></details>'
+ }).join('')
+ el('case').innerHTML='<div class="k">'+esc(c.id+' · '+r.mode+' · '+(event?.name||'Synthetic input'))+'</div><h2>'+esc(c.title)+'</h2>'+
+ '<p>Expected <b>'+esc(expected)+'</b> &nbsp; · &nbsp; Observed <b>'+esc(actual)+'</b> &nbsp; '+links+'</p>'+
+ '<div class="compare">'+detail+'</div><div class="pills">'+Object.entries(r.scores).map(([key,score])=>badge(key+' '+score,score)).join('')+'</div>'+
+ '<div class="line"><h3>Trace · '+t.length+' spans</h3><span class="k">'+esc(data.captured.slice(0,10))+' · '+ms(t[0].ms)+'</span></div>'+
+ '<div class="trace">'+esc(t[0].trace_id)+'</div>'+spans+
+ '<details id="raw"><summary>Inspect input, citations and scores</summary><pre>'+esc(JSON.stringify({clock:data.clock,case:c,profile:r.profile,actual:a,local:l,scores:r.scores,packages:data.packages,hashes:data.hashes},null,2))+'</pre></details>'
+}
+el('cases').onclick=e=>{const btn=e.target.closest('button');if(btn)location.hash=btn.dataset.case}
+window.onhashchange=render
+render()
+</script></body></html>

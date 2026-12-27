@@ -1,0 +1,4 @@
+-r requirements.txt
+ai-evaluation==1.1.0
+fi-instrumentation-otel==1.5.2
+litellm==1.78.7

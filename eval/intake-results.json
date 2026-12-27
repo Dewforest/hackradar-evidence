@@ -1,0 +1,5590 @@
+{
+  "captured": "2026-12-27T20:56:11+08:00",
+  "clock": "2026-12-27T20:00:00+08:00",
+  "packages": {
+    "ai-evaluation": "1.1.0",
+    "fi-instrumentation-otel": "1.5.2"
+  },
+  "hashes": {
+    "intake.js": "9411a8210d2f9a5a62d04f14d0113a362686bc702f7b8ab0a41a5a48ad6bb9b9",
+    "engine.js": "9d77055f9344adcedfc9a7e16a93625e218b92fc9dd1a47c00165f4a253fe8a6",
+    "examples.js": "833c15fea28f066f6a703789d84a0180e264296ecf37e84931e62f1c30915e8c",
+    "recording.js": "82782865aa7eb464cbaa5da4aff97b218e5f8527a36ec6682e09af2604fa4df2",
+    "eval/intake.cjs": "01dfba0ea973bdd1fed1dc14f4c1d3144cdd61a7255a4839323a14aacfb07098",
+    "eval/intake-cases.json": "f3320162d525e888627db69ce5fcaa78c9e60277a815a8f67fd6e6698bfa7240"
+  },
+  "samples": [
+    {
+      "name": "FrontierOR Challenge · Stage 1",
+      "urls": [
+        "https://frontieror-challenge.com/getting-started",
+        "https://frontieror-challenge.com/docs",
+        "https://frontieror-challenge.com/faq"
+      ]
+    },
+    {
+      "name": "AICD Global Hackathon · First submission",
+      "urls": [
+        "https://aicommunitydays.ai/hackathon"
+      ]
+    },
+    {
+      "name": "Weekend Lab · Synthetic exercise",
+      "urls": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Beyond the Prompt · Prize eligibility",
+      "urls": [
+        "https://www.fundexglobal.vc/hackathon"
+      ]
+    }
+  ],
+  "passed": 18,
+  "rows": [
+    {
+      "case": {
+        "id": "P1",
+        "title": "Three public sources, no confirmation",
+        "sample": 0,
+        "model": true,
+        "targets": [
+          "16",
+          "Main track"
+        ],
+        "state": "review",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z"
+      },
+      "mode": "Live Codex CLI",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "review",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [
+          "16",
+          "Main track"
+        ],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "conditions": 1
+      },
+      "local": {
+        "state": "review",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [
+          "16",
+          "Main track"
+        ],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "fbe02e318bdafbb2",
+          "parent": null,
+          "start_ns": "1798376133845924000",
+          "end_ns": "1798376157191454000",
+          "ms": 23345.53,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P1",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "review",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "04f42fe384301397",
+          "parent": "fbe02e318bdafbb2",
+          "start_ns": "1798376133846022000",
+          "end_ns": "1798376133846147000",
+          "ms": 0.125,
+          "status": "OK",
+          "attributes": {
+            "event": "FrontierOR Challenge · Stage 1",
+            "urls": [
+              "https://frontieror-challenge.com/getting-started",
+              "https://frontieror-challenge.com/docs",
+              "https://frontieror-challenge.com/faq"
+            ],
+            "count": 3,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "db29c1fd0e0ccca1",
+          "parent": "fbe02e318bdafbb2",
+          "start_ns": "1798376133846219000",
+          "end_ns": "1798376133879654000",
+          "ms": 33.435,
+          "status": "OK",
+          "attributes": {
+            "state": "review",
+            "target.hits": 2,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "planner.research · Codex CLI",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "73038b3302817237",
+          "parent": "fbe02e318bdafbb2",
+          "start_ns": "1798376133879891000",
+          "end_ns": "1798376151421233000",
+          "ms": 17541.342,
+          "status": "OK",
+          "attributes": {
+            "source.count": 3,
+            "claims.count": 6,
+            "gen_ai.span.kind": "LLM"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "ea1d240ed9bfd557",
+          "parent": "fbe02e318bdafbb2",
+          "start_ns": "1798376151421629000",
+          "end_ns": "1798376151456246000",
+          "ms": 34.617,
+          "status": "OK",
+          "attributes": {
+            "state": "review",
+            "part": "register",
+            "deadline": "2026-12-30T04:59:00.000Z",
+            "exact": true,
+            "target.hits": 2,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "ab778130a82caf68",
+          "parent": "fbe02e318bdafbb2",
+          "start_ns": "1798376151456461000",
+          "end_ns": "1798376157191411000",
+          "ms": 5734.95,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.conditions": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "92417ed189247369",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376151501329000",
+          "end_ns": "1798376157190975000",
+          "ms": 5689.646,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376151.50127,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.1532500027678907
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "df01f551a465e783",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376157191120000",
+          "end_ns": "1798376157191164000",
+          "ms": 0.044,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.1910589,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.008792005246505141
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "d9da1212c5759f13",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376157191204000",
+          "end_ns": "1798376157191230000",
+          "ms": 0.026,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.191187,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005417008651420474
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "66dd953cb5ca9b1c",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376157191259000",
+          "end_ns": "1798376157191281000",
+          "ms": 0.022,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.191247,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.00449999060947448
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "419a26663fb07bca",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376157191307000",
+          "end_ns": "1798376157191328000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.191296,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004458008334040642
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b1b480f0a7c0bec3bf02923a0a25aab5",
+          "span_id": "a223b02d79280218",
+          "parent": "ab778130a82caf68",
+          "start_ns": "1798376157191355000",
+          "end_ns": "1798376157191373000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.191343,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0040000013541430235
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "P2",
+        "title": "Same evidence, conditions confirmed",
+        "sample": 0,
+        "model": true,
+        "confirmed": true,
+        "state": "fit",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z"
+      },
+      "mode": "Recorded Codex output",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2026-12-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "34b81bf43ee610d0",
+          "parent": null,
+          "start_ns": "1798376157191679000",
+          "end_ns": "1798376157267456000",
+          "ms": 75.777,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P2",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": true,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "fit",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "c85d7cd15e6cb15b",
+          "parent": "34b81bf43ee610d0",
+          "start_ns": "1798376157191736000",
+          "end_ns": "1798376157191862000",
+          "ms": 0.126,
+          "status": "OK",
+          "attributes": {
+            "event": "FrontierOR Challenge · Stage 1",
+            "urls": [
+              "https://frontieror-challenge.com/getting-started",
+              "https://frontieror-challenge.com/docs",
+              "https://frontieror-challenge.com/faq"
+            ],
+            "count": 3,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "07e5aef958604146",
+          "parent": "34b81bf43ee610d0",
+          "start_ns": "1798376157191936000",
+          "end_ns": "1798376157232310000",
+          "ms": 40.374,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Reuse exact source match",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "9f8647e16238e53a",
+          "parent": "34b81bf43ee610d0",
+          "start_ns": "1798376157232542000",
+          "end_ns": "1798376157232593000",
+          "ms": 0.051,
+          "status": "OK",
+          "attributes": {
+            "recorded": "2026-12-27T20:55:51+08:00",
+            "claims.count": 6,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "433baf395a423294",
+          "parent": "34b81bf43ee610d0",
+          "start_ns": "1798376157232645000",
+          "end_ns": "1798376157266563000",
+          "ms": 33.918,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "part": "register",
+            "deadline": "2026-12-30T04:59:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "470643795713dd23",
+          "parent": "34b81bf43ee610d0",
+          "start_ns": "1798376157266831000",
+          "end_ns": "1798376157267411000",
+          "ms": 0.58,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "57287fa5fb839b47",
+          "parent": "470643795713dd23",
+          "start_ns": "1798376157267027000",
+          "end_ns": "1798376157267180000",
+          "ms": 0.153,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.266999,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.04083300882484764
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "b182b33302cb1993",
+          "parent": "470643795713dd23",
+          "start_ns": "1798376157267220000",
+          "end_ns": "1798376157267252000",
+          "ms": 0.032,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.2672052,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0077500008046627045
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "68ca467aa0512ea3",
+          "parent": "470643795713dd23",
+          "start_ns": "1798376157267280000",
+          "end_ns": "1798376157267300000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.2672682,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004540997906588018
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "0f8156871177022a",
+          "parent": "470643795713dd23",
+          "start_ns": "1798376157267325000",
+          "end_ns": "1798376157267344000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.267314,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004458997864276171
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "268982674534edf5b69b9f892302f3a9",
+          "span_id": "d0e5e1722487ff0c",
+          "parent": "470643795713dd23",
+          "start_ns": "1798376157267369000",
+          "end_ns": "1798376157267387000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.267358,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003915993147529662
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "P3",
+        "title": "Already registered for Stage 1",
+        "sample": 0,
+        "model": true,
+        "confirmed": true,
+        "registered": true,
+        "state": "fit",
+        "part": "submit",
+        "deadline": "2027-01-30T04:59:00.000Z"
+      },
+      "mode": "Recorded Codex output",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "fit",
+        "part": "submit",
+        "deadline": "2027-01-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "submit",
+        "deadline": "2027-01-30T04:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 44,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 45,
+            "length": 68,
+            "value": "2026-12-30T04:59:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 78,
+            "value": "2027-01-30T04:59:00.000Z"
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 36,
+            "value": null
+          },
+          {
+            "source": 3,
+            "field": "condition",
+            "proposed": false,
+            "start": 37,
+            "length": 34,
+            "value": null
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "b43242fa24a6debd",
+          "parent": null,
+          "start_ns": "1798376157267698000",
+          "end_ns": "1798376157327884000",
+          "ms": 60.186,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P3",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": true,
+            "profile.confirmed": true,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "fit",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "280f901ac3e52377",
+          "parent": "b43242fa24a6debd",
+          "start_ns": "1798376157267813000",
+          "end_ns": "1798376157267940000",
+          "ms": 0.127,
+          "status": "OK",
+          "attributes": {
+            "event": "FrontierOR Challenge · Stage 1",
+            "urls": [
+              "https://frontieror-challenge.com/getting-started",
+              "https://frontieror-challenge.com/docs",
+              "https://frontieror-challenge.com/faq"
+            ],
+            "count": 3,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "f10e37ea6be61f32",
+          "parent": "b43242fa24a6debd",
+          "start_ns": "1798376157268002000",
+          "end_ns": "1798376157298076000",
+          "ms": 30.074,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Reuse exact source match",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "c96e98c2782509a8",
+          "parent": "b43242fa24a6debd",
+          "start_ns": "1798376157298349000",
+          "end_ns": "1798376157298407000",
+          "ms": 0.058,
+          "status": "OK",
+          "attributes": {
+            "recorded": "2026-12-27T20:55:51+08:00",
+            "claims.count": 6,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "02d96fc64d69d66d",
+          "parent": "b43242fa24a6debd",
+          "start_ns": "1798376157298460000",
+          "end_ns": "1798376157327194000",
+          "ms": 28.734,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "part": "submit",
+            "deadline": "2027-01-30T04:59:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "0c9ebd8d783d95f2",
+          "parent": "b43242fa24a6debd",
+          "start_ns": "1798376157327393000",
+          "end_ns": "1798376157327855000",
+          "ms": 0.462,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "6cd68c20620866ae",
+          "parent": "0c9ebd8d783d95f2",
+          "start_ns": "1798376157327526000",
+          "end_ns": "1798376157327661000",
+          "ms": 0.135,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.327499,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.031458999728783965
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "976e13df5a2b9487",
+          "parent": "0c9ebd8d783d95f2",
+          "start_ns": "1798376157327696000",
+          "end_ns": "1798376157327717000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.3276842,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005083988071419299
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "ebeab1dd4f286b32",
+          "parent": "0c9ebd8d783d95f2",
+          "start_ns": "1798376157327740000",
+          "end_ns": "1798376157327758000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.32773,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0037910067476332188
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "b2235a0604c04aea",
+          "parent": "0c9ebd8d783d95f2",
+          "start_ns": "1798376157327782000",
+          "end_ns": "1798376157327798000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.32777,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036249984987080097
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "d9547b247d6721196f16c4fbf9c5b84a",
+          "span_id": "3be603dd005a7457",
+          "parent": "0c9ebd8d783d95f2",
+          "start_ns": "1798376157327819000",
+          "end_ns": "1798376157327836000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.32781,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004666988388635218
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "P4",
+        "title": "Solo applicant, minimum two",
+        "sample": 1,
+        "state": "team",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z"
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "team",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 17,
+            "value": [
+              2,
+              5
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 18,
+            "length": 49,
+            "value": "2027-01-05T22:59:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 68,
+            "length": 39,
+            "value": "2027-02-07T22:59:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "team",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 17,
+            "value": [
+              2,
+              5
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 18,
+            "length": 49,
+            "value": "2027-01-05T22:59:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 68,
+            "length": 39,
+            "value": "2027-02-07T22:59:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "131842573b8b1057",
+          "parent": null,
+          "start_ns": "1798376157328109000",
+          "end_ns": "1798376157403934000",
+          "ms": 75.825,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P4",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "team",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "c3fac7af2db7ed5c",
+          "parent": "131842573b8b1057",
+          "start_ns": "1798376157328168000",
+          "end_ns": "1798376157328251000",
+          "ms": 0.083,
+          "status": "OK",
+          "attributes": {
+            "event": "AICD Global Hackathon · First submission",
+            "urls": [
+              "https://aicommunitydays.ai/hackathon"
+            ],
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "9e08f5e1e1c601c9",
+          "parent": "131842573b8b1057",
+          "start_ns": "1798376157328296000",
+          "end_ns": "1798376157367393000",
+          "ms": 39.097,
+          "status": "OK",
+          "attributes": {
+            "state": "team",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "1c807d53760dace7",
+          "parent": "131842573b8b1057",
+          "start_ns": "1798376157367584000",
+          "end_ns": "1798376157403195000",
+          "ms": 35.611,
+          "status": "OK",
+          "attributes": {
+            "state": "team",
+            "part": "register",
+            "deadline": "2027-01-05T22:59:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "133f9bf278502c0f",
+          "parent": "131842573b8b1057",
+          "start_ns": "1798376157403445000",
+          "end_ns": "1798376157403901000",
+          "ms": 0.456,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "b814b8426727b50a",
+          "parent": "133f9bf278502c0f",
+          "start_ns": "1798376157403571000",
+          "end_ns": "1798376157403709000",
+          "ms": 0.138,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.403544,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.03233298775739968
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "23f2e61172008751",
+          "parent": "133f9bf278502c0f",
+          "start_ns": "1798376157403741000",
+          "end_ns": "1798376157403762000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.4037278,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0048330111894756556
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "fc518198a4ef98b1",
+          "parent": "133f9bf278502c0f",
+          "start_ns": "1798376157403787000",
+          "end_ns": "1798376157403805000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.403774,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0038750004023313522
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "ef39473e45d8ee47",
+          "parent": "133f9bf278502c0f",
+          "start_ns": "1798376157403826000",
+          "end_ns": "1798376157403843000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.403816,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003834007657133043
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "22498cdb845d0a0d353601d514e3368a",
+          "span_id": "ec0403af182deb29",
+          "parent": "133f9bf278502c0f",
+          "start_ns": "1798376157403866000",
+          "end_ns": "1798376157403882000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.4038558,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0034999975468963385
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "P5",
+        "title": "Paris winter time, two builders",
+        "sample": 1,
+        "team": 2,
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z"
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 2,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 17,
+            "value": [
+              2,
+              5
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 18,
+            "length": 49,
+            "value": "2027-01-05T22:59:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 68,
+            "length": 39,
+            "value": "2027-02-07T22:59:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-05T22:59:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 17,
+            "value": [
+              2,
+              5
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 18,
+            "length": 49,
+            "value": "2027-01-05T22:59:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 68,
+            "length": 39,
+            "value": "2027-02-07T22:59:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "425edfda7c086008",
+          "parent": null,
+          "start_ns": "1798376157404143000",
+          "end_ns": "1798376157475673000",
+          "ms": 71.53,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P5",
+            "profile.team": 2,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "fit",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "6c2f381c300bdfc9",
+          "parent": "425edfda7c086008",
+          "start_ns": "1798376157404202000",
+          "end_ns": "1798376157404269000",
+          "ms": 0.067,
+          "status": "OK",
+          "attributes": {
+            "event": "AICD Global Hackathon · First submission",
+            "urls": [
+              "https://aicommunitydays.ai/hackathon"
+            ],
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "9c4522554e23c70f",
+          "parent": "425edfda7c086008",
+          "start_ns": "1798376157404317000",
+          "end_ns": "1798376157440054000",
+          "ms": 35.737,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "7001e13f4ddd3a57",
+          "parent": "425edfda7c086008",
+          "start_ns": "1798376157440272000",
+          "end_ns": "1798376157474970000",
+          "ms": 34.698,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "part": "register",
+            "deadline": "2027-01-05T22:59:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "097d53a918524564",
+          "parent": "425edfda7c086008",
+          "start_ns": "1798376157475201000",
+          "end_ns": "1798376157475646000",
+          "ms": 0.445,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "874460cd177d2c62",
+          "parent": "097d53a918524564",
+          "start_ns": "1798376157475328000",
+          "end_ns": "1798376157475459000",
+          "ms": 0.131,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.4753048,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.02849999873433262
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "af7475be5a4f3100",
+          "parent": "097d53a918524564",
+          "start_ns": "1798376157475490000",
+          "end_ns": "1798376157475510000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.475476,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004540997906588018
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "704d030a5f550f2e",
+          "parent": "097d53a918524564",
+          "start_ns": "1798376157475532000",
+          "end_ns": "1798376157475549000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.475522,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0034580007195472717
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "de98b3f6048a200f",
+          "parent": "097d53a918524564",
+          "start_ns": "1798376157475570000",
+          "end_ns": "1798376157475586000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.475561,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003416993422433734
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "f59c40d48625e3648a24ac4da337ca16",
+          "span_id": "248efcd31a03ed8e",
+          "parent": "097d53a918524564",
+          "start_ns": "1798376157475608000",
+          "end_ns": "1798376157475623000",
+          "ms": 0.015,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376157.475598,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0030840019462630153
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "P6",
+        "title": "Age and prize residency, no dates",
+        "sample": 3,
+        "model": true,
+        "targets": [
+          "18",
+          "Australia"
+        ],
+        "state": "missing",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Live Codex CLI",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submit",
+          "register",
+          "team"
+        ],
+        "exact": true,
+        "target_hits": [
+          "18",
+          "Australia"
+        ],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 0,
+            "length": 38,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 39,
+            "length": 95,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "conditions": 1
+      },
+      "local": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submit",
+          "register",
+          "team"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": []
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "0db35b5a032f14b4",
+          "parent": null,
+          "start_ns": "1798376157475888000",
+          "end_ns": "1798376170710053000",
+          "ms": 13234.165,
+          "status": "OK",
+          "attributes": {
+            "case.id": "P6",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "missing",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load public excerpts",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "255227866f11c92d",
+          "parent": "0db35b5a032f14b4",
+          "start_ns": "1798376157475943000",
+          "end_ns": "1798376157476012000",
+          "ms": 0.069,
+          "status": "OK",
+          "attributes": {
+            "event": "Beyond the Prompt · Prize eligibility",
+            "urls": [
+              "https://www.fundexglobal.vc/hackathon"
+            ],
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "453da326bb1bf21e",
+          "parent": "0db35b5a032f14b4",
+          "start_ns": "1798376157476062000",
+          "end_ns": "1798376157503155000",
+          "ms": 27.093,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "planner.research · Codex CLI",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "96396970726d880a",
+          "parent": "0db35b5a032f14b4",
+          "start_ns": "1798376157503364000",
+          "end_ns": "1798376170677073000",
+          "ms": 13173.709,
+          "status": "OK",
+          "attributes": {
+            "source.count": 1,
+            "claims.count": 2,
+            "gen_ai.span.kind": "LLM"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "b45bb25834e5f75f",
+          "parent": "0db35b5a032f14b4",
+          "start_ns": "1798376170677367000",
+          "end_ns": "1798376170709148000",
+          "ms": 31.781,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 2,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "6c9e33a180e9e4d9",
+          "parent": "0db35b5a032f14b4",
+          "start_ns": "1798376170709424000",
+          "end_ns": "1798376170710005000",
+          "ms": 0.581,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.conditions": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "ef589c67dcb55691",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709577000",
+          "end_ns": "1798376170709731000",
+          "ms": 0.154,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.7095501,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.043790991185233
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "0f68a710d6f09ed2",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709770000",
+          "end_ns": "1798376170709796000",
+          "ms": 0.026,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.709753,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.00608300615567714
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "0062f4b9b4bc1334",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709823000",
+          "end_ns": "1798376170709843000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.709811,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004332992830313742
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "b9ccdfb81ee4494d",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709870000",
+          "end_ns": "1798376170709889000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.709856,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0043330073822289705
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "4e3b495eba815d31",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709913000",
+          "end_ns": "1798376170709931000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.709903,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0037910067476332188
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "844d7e2109084a92bb866f41503c197b",
+          "span_id": "677c38ef451ab2e9",
+          "parent": "6c9e33a180e9e4d9",
+          "start_ns": "1798376170709962000",
+          "end_ns": "1798376170709982000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.709951,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0037919962778687477
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X1",
+        "title": "One hour discrepancy",
+        "sample": 2,
+        "team": 2,
+        "state": "conflict",
+        "issue": "registerConflict",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 2,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "registerConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 41,
+            "value": "2027-01-04T16:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 59,
+            "length": 31,
+            "value": "2027-01-08T17:00:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "register",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T17:00:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "registerConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 41,
+            "value": "2027-01-04T16:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 59,
+            "length": 31,
+            "value": "2027-01-08T17:00:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "register",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T17:00:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "b46c1c5361f5eb7b",
+          "parent": null,
+          "start_ns": "1798376170710279000",
+          "end_ns": "1798376170776685000",
+          "ms": 66.406,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X1",
+            "profile.team": 2,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "conflict",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "d9150d8e0853df13",
+          "parent": "b46c1c5361f5eb7b",
+          "start_ns": "1798376170710349000",
+          "end_ns": "1798376170710412000",
+          "ms": 0.063,
+          "status": "OK",
+          "attributes": {
+            "event": "Weekend Lab · Synthetic exercise",
+            "urls": [
+              "",
+              ""
+            ],
+            "count": 2,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "d57947a84d13822a",
+          "parent": "b46c1c5361f5eb7b",
+          "start_ns": "1798376170710454000",
+          "end_ns": "1798376170745392000",
+          "ms": 34.938,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "094d241d91820547",
+          "parent": "b46c1c5361f5eb7b",
+          "start_ns": "1798376170745624000",
+          "end_ns": "1798376170775849000",
+          "ms": 30.225,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "708977d5485032f8",
+          "parent": "b46c1c5361f5eb7b",
+          "start_ns": "1798376170776121000",
+          "end_ns": "1798376170776657000",
+          "ms": 0.536,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "c50c8d9f73c3bd82",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776263000",
+          "end_ns": "1798376170776416000",
+          "ms": 0.153,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.776236,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.039582999306730926
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "a53d39688b140490",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776450000",
+          "end_ns": "1798376170776474000",
+          "ms": 0.024,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.776437,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005374997272156179
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "70f08f0931409d6a",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776498000",
+          "end_ns": "1798376170776515000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.7764878,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036249984987080097
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "8656a4711541c877",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776540000",
+          "end_ns": "1798376170776558000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.7765272,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003667009877972305
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "37dd382137518587",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776581000",
+          "end_ns": "1798376170776597000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.77657,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0037909921957179904
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5fb52bd12967aedc9bb0d7a615c56967",
+          "span_id": "9f0f6693687ed843",
+          "parent": "708977d5485032f8",
+          "start_ns": "1798376170776621000",
+          "end_ns": "1798376170776636000",
+          "ms": 0.015,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.776608,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0031249946914613247
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X2",
+        "title": "Two time zones, one signup cutoff",
+        "texts": [
+          "Teams of 2 to 4. Registration closes 2027-01-04 16:00 UTC. Submit by 2027-01-08 17:00 UTC.",
+          "报名截止 2027-01-05 00:00 UTC+08:00"
+        ],
+        "team": 2,
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-04T16:00:00.000Z"
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 2,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-04T16:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 41,
+            "value": "2027-01-04T16:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 59,
+            "length": 31,
+            "value": "2027-01-08T17:00:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "register",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T16:00:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-04T16:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 41,
+            "value": "2027-01-04T16:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 59,
+            "length": 31,
+            "value": "2027-01-08T17:00:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "register",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T16:00:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "58e3a94e8e744cc6",
+          "parent": null,
+          "start_ns": "1798376170776917000",
+          "end_ns": "1798376170840228000",
+          "ms": 63.311,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X2",
+            "profile.team": 2,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "fit",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "aa6b3aa4d90e1e40",
+          "parent": "58e3a94e8e744cc6",
+          "start_ns": "1798376170776982000",
+          "end_ns": "1798376170776999000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "count": 2,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "c67aca3c36ced031",
+          "parent": "58e3a94e8e744cc6",
+          "start_ns": "1798376170777040000",
+          "end_ns": "1798376170808408000",
+          "ms": 31.368,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "a8fa1a613b1604b4",
+          "parent": "58e3a94e8e744cc6",
+          "start_ns": "1798376170808638000",
+          "end_ns": "1798376170839521000",
+          "ms": 30.883,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "part": "register",
+            "deadline": "2027-01-04T16:00:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "911c97378a3e5afd",
+          "parent": "58e3a94e8e744cc6",
+          "start_ns": "1798376170839746000",
+          "end_ns": "1798376170840203000",
+          "ms": 0.457,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "c5e08412871b323d",
+          "parent": "911c97378a3e5afd",
+          "start_ns": "1798376170839876000",
+          "end_ns": "1798376170840010000",
+          "ms": 0.134,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.839851,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.03316599759273231
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "f05781aa3503e812",
+          "parent": "911c97378a3e5afd",
+          "start_ns": "1798376170840043000",
+          "end_ns": "1798376170840065000",
+          "ms": 0.022,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.840029,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005166002665646374
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "4a066744fc274ed8",
+          "parent": "911c97378a3e5afd",
+          "start_ns": "1798376170840089000",
+          "end_ns": "1798376170840106000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.840078,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0038750004023313522
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "645a2bae53f7833b",
+          "parent": "911c97378a3e5afd",
+          "start_ns": "1798376170840128000",
+          "end_ns": "1798376170840145000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.840118,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003834007657133043
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "358b39a59faf1e3df4b9fca80118c920",
+          "span_id": "d4052015c4089d3b",
+          "parent": "911c97378a3e5afd",
+          "start_ns": "1798376170840168000",
+          "end_ns": "1798376170840184000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.840157,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003249995643272996
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X3",
+        "title": "Ambiguous IST label",
+        "texts": [
+          "Solo allowed. Register by 2027-01-02 19:00 IST. Submit by 2027-01-03 16:00 UTC."
+        ],
+        "state": "missing",
+        "issue": "time",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "time"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-03T16:00:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "time"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": null
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-03T16:00:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "97e9340a167b6a64",
+          "parent": null,
+          "start_ns": "1798376170840438000",
+          "end_ns": "1798376170922547000",
+          "ms": 82.109,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X3",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "missing",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "b1af0e20b89e1c19",
+          "parent": "97e9340a167b6a64",
+          "start_ns": "1798376170840502000",
+          "end_ns": "1798376170840518000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "95b1d5937e0c05d9",
+          "parent": "97e9340a167b6a64",
+          "start_ns": "1798376170840559000",
+          "end_ns": "1798376170885134000",
+          "ms": 44.575,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "d25511879fb3f615",
+          "parent": "97e9340a167b6a64",
+          "start_ns": "1798376170885431000",
+          "end_ns": "1798376170921499000",
+          "ms": 36.068,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "8c6f4db88b698aa9",
+          "parent": "97e9340a167b6a64",
+          "start_ns": "1798376170921834000",
+          "end_ns": "1798376170922515000",
+          "ms": 0.681,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "75c0b97ec52a5486",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922021000",
+          "end_ns": "1798376170922238000",
+          "ms": 0.217,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.921985,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.05466700531542301
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "88e79b97b037e5c6",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922284000",
+          "end_ns": "1798376170922309000",
+          "ms": 0.025,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.922262,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005875001079402864
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "c3815c557eb36b5b",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922337000",
+          "end_ns": "1798376170922360000",
+          "ms": 0.023,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.922323,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005084002623334527
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "ce9f8868e271fac4",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922387000",
+          "end_ns": "1798376170922405000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.9223738,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0040000013541430235
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "15af8cd240f44ff5",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922430000",
+          "end_ns": "1798376170922447000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.9224179,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036660057958215475
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "4090a5ad12caf14753193362c5ffed1d",
+          "span_id": "c970eeda7135e25e",
+          "parent": "8c6f4db88b698aa9",
+          "start_ns": "1798376170922474000",
+          "end_ns": "1798376170922491000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.9224598,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003374996595084667
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X4",
+        "title": "Two incompatible team sizes",
+        "texts": [
+          "Teams of 1 to 3. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT.",
+          "Teams of 2 to 5."
+        ],
+        "state": "conflict",
+        "issue": "teamConflict",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "teamConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              1,
+              3
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 51,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              5
+            ]
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "teamConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              1,
+              3
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 51,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              2,
+              5
+            ]
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "b219ece653c66329",
+          "parent": null,
+          "start_ns": "1798376170922796000",
+          "end_ns": "1798376170990827000",
+          "ms": 68.031,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X4",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "conflict",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "6815126fd35383d9",
+          "parent": "b219ece653c66329",
+          "start_ns": "1798376170922858000",
+          "end_ns": "1798376170922875000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "count": 2,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "bc6008d09b5f340c",
+          "parent": "b219ece653c66329",
+          "start_ns": "1798376170922952000",
+          "end_ns": "1798376170958303000",
+          "ms": 35.351,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "225c9f2510fe690f",
+          "parent": "b219ece653c66329",
+          "start_ns": "1798376170958611000",
+          "end_ns": "1798376170989908000",
+          "ms": 31.297,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "28a5a2f2987cd32d",
+          "parent": "b219ece653c66329",
+          "start_ns": "1798376170990193000",
+          "end_ns": "1798376170990779000",
+          "ms": 0.586,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "96910551011eb63c",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990359000",
+          "end_ns": "1798376170990518000",
+          "ms": 0.159,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.990326,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.03850000211969018
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "8df91275fe21cbe2",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990556000",
+          "end_ns": "1798376170990581000",
+          "ms": 0.025,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.990541,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005916997906751931
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "d5e1c30f5d323d12",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990609000",
+          "end_ns": "1798376170990628000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.990595,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004125002305954695
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "f20b6e78ab95de30",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990655000",
+          "end_ns": "1798376170990674000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.9906409,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004415996954776347
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "f147bbf0ec520299",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990697000",
+          "end_ns": "1798376170990715000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.990687,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0038750004023313522
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "26d4455bc3eec91814940a6615c3236d",
+          "span_id": "79229894135342de",
+          "parent": "28a5a2f2987cd32d",
+          "start_ns": "1798376170990738000",
+          "end_ns": "1798376170990755000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376170.990727,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0034999975468963385
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X5",
+        "title": "Fabricated model deadline",
+        "texts": [
+          "Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."
+        ],
+        "claims": [
+          {
+            "source": 1,
+            "field": "submit",
+            "quote": "Submit by 2027-01-05 12:30 GMT."
+          }
+        ],
+        "reject": 1,
+        "issue": "model",
+        "state": "missing",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Injected test claim",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "model"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [
+          {
+            "field": "submit",
+            "source": 1,
+            "reason": "quote"
+          }
+        ],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "c31cc1b2f897fe46",
+          "parent": null,
+          "start_ns": "1798376170991036000",
+          "end_ns": "1798376171054724000",
+          "ms": 63.688,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X5",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "missing",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "fb4fd2a1f02bc449",
+          "parent": "c31cc1b2f897fe46",
+          "start_ns": "1798376170991099000",
+          "end_ns": "1798376170991117000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "7276b47c4bca1837",
+          "parent": "c31cc1b2f897fe46",
+          "start_ns": "1798376170991160000",
+          "end_ns": "1798376171022849000",
+          "ms": 31.689,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "0347286505e8f661",
+          "parent": "c31cc1b2f897fe46",
+          "start_ns": "1798376171023134000",
+          "end_ns": "1798376171053897000",
+          "ms": 30.763,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 1,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "274ed398a1875ed8",
+          "parent": "c31cc1b2f897fe46",
+          "start_ns": "1798376171054142000",
+          "end_ns": "1798376171054696000",
+          "ms": 0.554,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "15750fd289025111",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054280000",
+          "end_ns": "1798376171054430000",
+          "ms": 0.15,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.054255,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.03925000783056021
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "e4e0e1fc7c8f6f28",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054467000",
+          "end_ns": "1798376171054489000",
+          "ms": 0.022,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.054452,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005250010872259736
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "feaffa18b6a026df",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054516000",
+          "end_ns": "1798376171054535000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.054503,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004124987754039466
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "59ba2147fdb11d9a",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054575000",
+          "end_ns": "1798376171054592000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.0545468,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0038750004023313522
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "63a57499f3fa3f3e",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054614000",
+          "end_ns": "1798376171054630000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.054604,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0031249946914613247
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "5af59c17ec8829c095bf5c369c363511",
+          "span_id": "984953dd865680f9",
+          "parent": "274ed398a1875ed8",
+          "start_ns": "1798376171054658000",
+          "end_ns": "1798376171054674000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.054642,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0031669915188103914
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X6",
+        "title": "Unsupported AI role for an exact quote",
+        "texts": [
+          "Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."
+        ],
+        "claims": [
+          {
+            "source": 1,
+            "field": "register",
+            "quote": "Submit by 2027-01-04 12:30 GMT."
+          }
+        ],
+        "reject": 1,
+        "issue": "model",
+        "state": "missing",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Injected test claim",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "time",
+          "model"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [
+          {
+            "field": "register",
+            "source": 1,
+            "reason": "role"
+          }
+        ],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "unclear",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "0278f3a80551dc9e",
+          "parent": null,
+          "start_ns": "1798376171054927000",
+          "end_ns": "1798376171122157000",
+          "ms": 67.23,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X6",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "missing",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "df7fd65397c2add1",
+          "parent": "0278f3a80551dc9e",
+          "start_ns": "1798376171055107000",
+          "end_ns": "1798376171055135000",
+          "ms": 0.028,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "16fe06ae1a7441dd",
+          "parent": "0278f3a80551dc9e",
+          "start_ns": "1798376171055193000",
+          "end_ns": "1798376171085617000",
+          "ms": 30.424,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "63fafc69a2252388",
+          "parent": "0278f3a80551dc9e",
+          "start_ns": "1798376171085874000",
+          "end_ns": "1798376171120989000",
+          "ms": 35.115,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 1,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "37372059fdec2255",
+          "parent": "0278f3a80551dc9e",
+          "start_ns": "1798376171121260000",
+          "end_ns": "1798376171122130000",
+          "ms": 0.87,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "751ec83ee0df3c9b",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171121417000",
+          "end_ns": "1798376171121613000",
+          "ms": 0.196,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.121386,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.051041992264799774
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "7ebee2dd28f0dc15",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171121652000",
+          "end_ns": "1798376171121679000",
+          "ms": 0.027,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.121633,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005875001079402864
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "801607c68c7de6f8",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171121705000",
+          "end_ns": "1798376171121724000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.1216938,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004125002305954695
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "477477ec74dc2a3a",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171121754000",
+          "end_ns": "1798376171121775000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.12174,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004875008016824722
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "a0ac655b9031c1a5",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171121806000",
+          "end_ns": "1798376171122046000",
+          "ms": 0.24,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.121791,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.22024998906999826
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a630f2991007299c5392787492d4fd5c",
+          "span_id": "974c2a18aa6cf630",
+          "parent": "37372059fdec2255",
+          "start_ns": "1798376171122077000",
+          "end_ns": "1798376171122101000",
+          "ms": 0.024,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.1220632,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005041001713834703
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X7",
+        "title": "One second past signup",
+        "texts": [
+          "允许单人参赛。报名截止 2026年12月27日 19:59:59 北京时间。提交截止 2027年1月5日 16:00 北京时间。"
+        ],
+        "state": "late",
+        "part": "register",
+        "deadline": "2026-12-27T11:59:59.000Z"
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "late",
+        "part": "register",
+        "deadline": "2026-12-27T11:59:59.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 6,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 7,
+            "length": 30,
+            "value": "2026-12-27T11:59:59.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 38,
+            "length": 25,
+            "value": "2027-01-05T08:00:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "late",
+        "part": "register",
+        "deadline": "2026-12-27T11:59:59.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 6,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 7,
+            "length": 30,
+            "value": "2026-12-27T11:59:59.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 38,
+            "length": 25,
+            "value": "2027-01-05T08:00:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "bfd163bef696b066",
+          "parent": null,
+          "start_ns": "1798376171122395000",
+          "end_ns": "1798376171196515000",
+          "ms": 74.12,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X7",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "late",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "dc5e0edc816c638e",
+          "parent": "bfd163bef696b066",
+          "start_ns": "1798376171122461000",
+          "end_ns": "1798376171122482000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "8e3c0586c02efa8e",
+          "parent": "bfd163bef696b066",
+          "start_ns": "1798376171122531000",
+          "end_ns": "1798376171158147000",
+          "ms": 35.616,
+          "status": "OK",
+          "attributes": {
+            "state": "late",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "8bec18c884e3a183",
+          "parent": "bfd163bef696b066",
+          "start_ns": "1798376171158466000",
+          "end_ns": "1798376171195809000",
+          "ms": 37.343,
+          "status": "OK",
+          "attributes": {
+            "state": "late",
+            "part": "register",
+            "deadline": "2026-12-27T11:59:59.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "f1656aa9e6ce5e72",
+          "parent": "bfd163bef696b066",
+          "start_ns": "1798376171196013000",
+          "end_ns": "1798376171196487000",
+          "ms": 0.474,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "325ef8c943201053",
+          "parent": "f1656aa9e6ce5e72",
+          "start_ns": "1798376171196138000",
+          "end_ns": "1798376171196270000",
+          "ms": 0.132,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.196115,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.034957993193529546
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "99883db34b0144df",
+          "parent": "f1656aa9e6ce5e72",
+          "start_ns": "1798376171196309000",
+          "end_ns": "1798376171196333000",
+          "ms": 0.024,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.19629,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.006000002031214535
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "c469618bbdf6bdf0",
+          "parent": "f1656aa9e6ce5e72",
+          "start_ns": "1798376171196360000",
+          "end_ns": "1798376171196379000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.196348,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0041669991333037615
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "4b0bce27e9155c32",
+          "parent": "f1656aa9e6ce5e72",
+          "start_ns": "1798376171196403000",
+          "end_ns": "1798376171196422000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.1963918,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004250003257766366
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "20d9e4ae7e1404aa83dd37936eb8a4f9",
+          "span_id": "c7d8a964073617f8",
+          "parent": "f1656aa9e6ce5e72",
+          "start_ns": "1798376171196446000",
+          "end_ns": "1798376171196465000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.196435,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003500012098811567
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X8",
+        "title": "Unfamiliar role requires human sign-off",
+        "texts": [
+          "Solo allowed.\nEnrollment freezes 2027-01-02 19:00 GMT.\nSubmit by 2027-01-04 12:30 GMT."
+        ],
+        "claims": [
+          {
+            "source": 1,
+            "field": "register",
+            "quote": "Enrollment freezes 2027-01-02 19:00 GMT."
+          }
+        ],
+        "state": "review",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Injected test claim",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "review",
+        "part": null,
+        "deadline": null,
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 55,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": true,
+            "start": 14,
+            "length": 40,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 14,
+            "length": 40,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "register"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 55,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "af38b12a0f12e11e",
+          "parent": null,
+          "start_ns": "1798376171196725000",
+          "end_ns": "1798376171270820000",
+          "ms": 74.095,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X8",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "review",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "49719bd569a6dfad",
+          "parent": "af38b12a0f12e11e",
+          "start_ns": "1798376171196784000",
+          "end_ns": "1798376171196800000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "def4212a16d06276",
+          "parent": "af38b12a0f12e11e",
+          "start_ns": "1798376171196850000",
+          "end_ns": "1798376171232358000",
+          "ms": 35.508,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "7424b330fa2828c5",
+          "parent": "af38b12a0f12e11e",
+          "start_ns": "1798376171232696000",
+          "end_ns": "1798376171269843000",
+          "ms": 37.147,
+          "status": "OK",
+          "attributes": {
+            "state": "review",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "1aa393f43edc172b",
+          "parent": "af38b12a0f12e11e",
+          "start_ns": "1798376171270076000",
+          "end_ns": "1798376171270773000",
+          "ms": 0.697,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "ab6945b9535ed2ed",
+          "parent": "1aa393f43edc172b",
+          "start_ns": "1798376171270216000",
+          "end_ns": "1798376171270421000",
+          "ms": 0.205,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.270189,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.05183300527278334
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "53ba0bcae0e5489e",
+          "parent": "1aa393f43edc172b",
+          "start_ns": "1798376171270512000",
+          "end_ns": "1798376171270554000",
+          "ms": 0.042,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.270459,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.00954199640545994
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "ed2808570aae6b3a",
+          "parent": "1aa393f43edc172b",
+          "start_ns": "1798376171270606000",
+          "end_ns": "1798376171270637000",
+          "ms": 0.031,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.27058,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0064580090111121535
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "1e11ddd987839e9a",
+          "parent": "1aa393f43edc172b",
+          "start_ns": "1798376171270674000",
+          "end_ns": "1798376171270695000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.270659,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0045000051613897085
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "783eda6045db07391cddb02317974b7e",
+          "span_id": "f7300c3c5487d23d",
+          "parent": "1aa393f43edc172b",
+          "start_ns": "1798376171270724000",
+          "end_ns": "1798376171270748000",
+          "ms": 0.024,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.270709,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.008292001439258456
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X9",
+        "title": "After accepting the proposed role",
+        "texts": [
+          "Solo allowed.\nEnrollment freezes 2027-01-02 19:00 GMT.\nSubmit by 2027-01-04 12:30 GMT."
+        ],
+        "claims": [
+          {
+            "source": 1,
+            "field": "register",
+            "quote": "Enrollment freezes 2027-01-02 19:00 GMT."
+          }
+        ],
+        "confirmed": true,
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z"
+      },
+      "mode": "Injected test claim",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "fit",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 55,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": true,
+            "start": 14,
+            "length": 40,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "condition",
+            "proposed": false,
+            "start": 14,
+            "length": 40,
+            "value": null
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "register"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 55,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "d571f99ae6e3e666",
+          "parent": null,
+          "start_ns": "1798376171271111000",
+          "end_ns": "1798376171340466000",
+          "ms": 69.355,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X9",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": true,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "fit",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "f9aa7614d57a651c",
+          "parent": "d571f99ae6e3e666",
+          "start_ns": "1798376171271183000",
+          "end_ns": "1798376171271200000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "3a65d26e98d1d05b",
+          "parent": "d571f99ae6e3e666",
+          "start_ns": "1798376171271244000",
+          "end_ns": "1798376171305212000",
+          "ms": 33.968,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "607da4cb82496146",
+          "parent": "d571f99ae6e3e666",
+          "start_ns": "1798376171305527000",
+          "end_ns": "1798376171339604000",
+          "ms": 34.077,
+          "status": "OK",
+          "attributes": {
+            "state": "fit",
+            "part": "register",
+            "deadline": "2027-01-02T19:00:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "5a9b3b3ec9569df9",
+          "parent": "d571f99ae6e3e666",
+          "start_ns": "1798376171339862000",
+          "end_ns": "1798376171340437000",
+          "ms": 0.575,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "d2030537007e9cbc",
+          "parent": "5a9b3b3ec9569df9",
+          "start_ns": "1798376171340027000",
+          "end_ns": "1798376171340205000",
+          "ms": 0.178,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.340001,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.04183399141766131
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "07e5e86fa52dfd21",
+          "parent": "5a9b3b3ec9569df9",
+          "start_ns": "1798376171340247000",
+          "end_ns": "1798376171340278000",
+          "ms": 0.031,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.340228,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.007499998901039362
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "620af3dc3c2bc4d4",
+          "parent": "5a9b3b3ec9569df9",
+          "start_ns": "1798376171340312000",
+          "end_ns": "1798376171340332000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.340294,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004374989657662809
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "bfdc78f3f824f139",
+          "parent": "5a9b3b3ec9569df9",
+          "start_ns": "1798376171340358000",
+          "end_ns": "1798376171340377000",
+          "ms": 0.019,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.340346,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036669953260570765
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "a2f65ee02cbaf067f57b8d8cc5417ec8",
+          "span_id": "37910ce1ed6a0c04",
+          "parent": "5a9b3b3ec9569df9",
+          "start_ns": "1798376171340401000",
+          "end_ns": "1798376171340417000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.34039,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003374996595084667
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X10",
+        "title": "Conflicting submission cutoffs",
+        "texts": [
+          "Solo allowed. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT.",
+          "Submit by 2027-01-04 13:30 GMT."
+        ],
+        "state": "conflict",
+        "issue": "submitConflict",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submitConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T13:30:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "conflict",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submitConflict"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 13,
+            "value": [
+              1,
+              null
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 14,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 48,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          },
+          {
+            "source": 2,
+            "field": "submit",
+            "proposed": false,
+            "start": 0,
+            "length": 31,
+            "value": "2027-01-04T13:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "f7c082255101dc74",
+          "parent": null,
+          "start_ns": "1798376171340704000",
+          "end_ns": "1798376171415034000",
+          "ms": 74.33,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X10",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "conflict",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "81c29a8597fd870a",
+          "parent": "f7c082255101dc74",
+          "start_ns": "1798376171340767000",
+          "end_ns": "1798376171340782000",
+          "ms": 0.015,
+          "status": "OK",
+          "attributes": {
+            "count": 2,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "980db56eb189d0f5",
+          "parent": "f7c082255101dc74",
+          "start_ns": "1798376171340824000",
+          "end_ns": "1798376171381857000",
+          "ms": 41.033,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "f22b0a2fcd053278",
+          "parent": "f7c082255101dc74",
+          "start_ns": "1798376171382140000",
+          "end_ns": "1798376171414152000",
+          "ms": 32.012,
+          "status": "OK",
+          "attributes": {
+            "state": "conflict",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "10c39169b99d38d2",
+          "parent": "f7c082255101dc74",
+          "start_ns": "1798376171414399000",
+          "end_ns": "1798376171415000000",
+          "ms": 0.601,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "e4ceb5e59c326f27",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414554000",
+          "end_ns": "1798376171414726000",
+          "ms": 0.172,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.4145238,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.038124999264255166
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "af3ae9b18b9bbb81",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414769000",
+          "end_ns": "1798376171414794000",
+          "ms": 0.025,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.414751,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0061250029830262065
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "d9b504bc592a3293",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414821000",
+          "end_ns": "1798376171414841000",
+          "ms": 0.02,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.414809,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004832996637560427
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "0cddca290a3266e7",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414870000",
+          "end_ns": "1798376171414888000",
+          "ms": 0.018,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.414858,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004040994099341333
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "f1c7a40e64224a95",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414910000",
+          "end_ns": "1798376171414927000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.4149,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036669953260570765
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "9c6b49d09805e0b14082afacc266d079",
+          "span_id": "3089b3fa7c144c72",
+          "parent": "10c39169b99d38d2",
+          "start_ns": "1798376171414954000",
+          "end_ns": "1798376171414975000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.414939,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.004250003257766366
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X11",
+        "title": "Source removed",
+        "texts": [],
+        "state": "missing",
+        "issue": "submit",
+        "part": null,
+        "deadline": null
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 16,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submit",
+          "register",
+          "team"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": []
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1,
+        "issue": 1
+      },
+      "local": {
+        "state": "missing",
+        "part": null,
+        "deadline": null,
+        "issues": [
+          "submit",
+          "register",
+          "team"
+        ],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": []
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "9a281069b70b7546",
+          "parent": null,
+          "start_ns": "1798376171415280000",
+          "end_ns": "1798376171475428000",
+          "ms": 60.148,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X11",
+            "profile.team": 1,
+            "profile.hours": 16,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "missing",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "c84574c10577410e",
+          "parent": "9a281069b70b7546",
+          "start_ns": "1798376171415345000",
+          "end_ns": "1798376171415358000",
+          "ms": 0.013,
+          "status": "OK",
+          "attributes": {
+            "count": 0,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "9b26a4e4dead59cb",
+          "parent": "9a281069b70b7546",
+          "start_ns": "1798376171415399000",
+          "end_ns": "1798376171442744000",
+          "ms": 27.345,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "038a5e65d210c359",
+          "parent": "9a281069b70b7546",
+          "start_ns": "1798376171442994000",
+          "end_ns": "1798376171474619000",
+          "ms": 31.625,
+          "status": "OK",
+          "attributes": {
+            "state": "missing",
+            "part": "none",
+            "deadline": "none",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "a06e06c5b603626a",
+          "parent": "9a281069b70b7546",
+          "start_ns": "1798376171474862000",
+          "end_ns": "1798376171475399000",
+          "ms": 0.537,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "score.issue": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "b073d916e7c5b63e",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475009000",
+          "end_ns": "1798376171475159000",
+          "ms": 0.15,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.474976,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.036708006518892944
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "868154aa312c9310",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475197000",
+          "end_ns": "1798376171475220000",
+          "ms": 0.023,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.4751801,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0051670067477971315
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "4b8dcaad9c6e2dad",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475246000",
+          "end_ns": "1798376171475263000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.475233,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036660057958215475
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "d7185deaf17e7aed",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475287000",
+          "end_ns": "1798376171475304000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.475277,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.003749999450519681
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "eea2af9f55b4a7b2",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475326000",
+          "end_ns": "1798376171475342000",
+          "ms": 0.016,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.475316,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0034999975468963385
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "b59073f04f76cd3c1e451eaa17257d6c",
+          "span_id": "d19ea0a99ad53bc3",
+          "parent": "a06e06c5b603626a",
+          "start_ns": "1798376171475362000",
+          "end_ns": "1798376171475377000",
+          "ms": 0.015,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.475352,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0032090028980746865
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "X12",
+        "title": "Build would exceed available hours",
+        "texts": [
+          "Teams of 1 to 3. Register by 2027-01-02 19:00 GMT. Submit by 2027-01-04 12:30 GMT."
+        ],
+        "hours": 3,
+        "state": "tight",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z"
+      },
+      "mode": "Local rules",
+      "profile": {
+        "team": 1,
+        "hours": 3,
+        "focus": "Agent",
+        "kvm": false
+      },
+      "actual": {
+        "state": "tight",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              1,
+              3
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 51,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "scores": {
+        "state": 1,
+        "part": 1,
+        "deadline": 1,
+        "grounding": 1,
+        "rejections": 1
+      },
+      "local": {
+        "state": "tight",
+        "part": "register",
+        "deadline": "2027-01-02T19:00:00.000Z",
+        "issues": [],
+        "exact": true,
+        "target_hits": [],
+        "rejected": [],
+        "citations": [
+          {
+            "source": 1,
+            "field": "team",
+            "proposed": false,
+            "start": 0,
+            "length": 16,
+            "value": [
+              1,
+              3
+            ]
+          },
+          {
+            "source": 1,
+            "field": "register",
+            "proposed": false,
+            "start": 17,
+            "length": 33,
+            "value": "2027-01-02T19:00:00.000Z"
+          },
+          {
+            "source": 1,
+            "field": "submit",
+            "proposed": false,
+            "start": 51,
+            "length": 31,
+            "value": "2027-01-04T12:30:00.000Z"
+          }
+        ]
+      },
+      "trace": [
+        {
+          "name": "HackRadar.intake",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "c7fac0ba939daaf8",
+          "parent": null,
+          "start_ns": "1798376171475647000",
+          "end_ns": "1798376171543445000",
+          "ms": 67.798,
+          "status": "OK",
+          "attributes": {
+            "case.id": "X12",
+            "profile.team": 1,
+            "profile.hours": 3,
+            "profile.registered": false,
+            "profile.confirmed": false,
+            "clock": "2026-12-27T20:00:00+08:00",
+            "pass": true,
+            "state": "tight",
+            "gen_ai.span.kind": "AGENT"
+          }
+        },
+        {
+          "name": "Load synthetic input",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "d2235056d800073a",
+          "parent": "c7fac0ba939daaf8",
+          "start_ns": "1798376171475710000",
+          "end_ns": "1798376171475725000",
+          "ms": 0.015,
+          "status": "OK",
+          "attributes": {
+            "count": 1,
+            "gen_ai.span.kind": "RETRIEVER"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · local rules",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "9c01a093ec2480bb",
+          "parent": "c7fac0ba939daaf8",
+          "start_ns": "1798376171475764000",
+          "end_ns": "1798376171506889000",
+          "ms": 31.125,
+          "status": "OK",
+          "attributes": {
+            "state": "tight",
+            "target.hits": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "RuleAgent.inspect · verify and decide",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "b4e1c50c38e779c9",
+          "parent": "c7fac0ba939daaf8",
+          "start_ns": "1798376171507148000",
+          "end_ns": "1798376171542509000",
+          "ms": 35.361,
+          "status": "OK",
+          "attributes": {
+            "state": "tight",
+            "part": "register",
+            "deadline": "2027-01-02T19:00:00.000Z",
+            "exact": true,
+            "target.hits": 0,
+            "claims.rejected": 0,
+            "gen_ai.span.kind": "TOOL"
+          }
+        },
+        {
+          "name": "Future AGI · local equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "d773cc99e68ced67",
+          "parent": "c7fac0ba939daaf8",
+          "start_ns": "1798376171542829000",
+          "end_ns": "1798376171543399000",
+          "ms": 0.57,
+          "status": "OK",
+          "attributes": {
+            "score.state": 1,
+            "score.part": 1,
+            "score.deadline": 1,
+            "score.grounding": 1,
+            "score.rejections": 1,
+            "gen_ai.span.kind": "EVALUATOR"
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "7a1be8415f2334d1",
+          "parent": "d773cc99e68ced67",
+          "start_ns": "1798376171543013000",
+          "end_ns": "1798376171543203000",
+          "ms": 0.19,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.542974,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0466250057797879
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "79cb0e3107e3d774",
+          "parent": "d773cc99e68ced67",
+          "start_ns": "1798376171543237000",
+          "end_ns": "1798376171543258000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.543224,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.005125009920448065
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "eeb7b036f2cb26b6",
+          "parent": "d773cc99e68ced67",
+          "start_ns": "1798376171543281000",
+          "end_ns": "1798376171543298000",
+          "ms": 0.017,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.5432708,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036249984987080097
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "489cacc1b47c824f",
+          "parent": "d773cc99e68ced67",
+          "start_ns": "1798376171543320000",
+          "end_ns": "1798376171543341000",
+          "ms": 0.021,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.543309,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0036249984987080097
+          }
+        },
+        {
+          "name": "eval.equals",
+          "trace_id": "32091a0490ac04c530b94677ee764d25",
+          "span_id": "560bf0cf4814da79",
+          "parent": "d773cc99e68ced67",
+          "start_ns": "1798376171543366000",
+          "end_ns": "1798376171543380000",
+          "ms": 0.014,
+          "status": "OK",
+          "attributes": {
+            "eval.evaluated_at": 1798376171.543355,
+            "gen_ai.span.kind": "EVALUATOR",
+            "gen_ai.evaluation.name": "equals",
+            "gen_ai.evaluation.score.value": 1.0,
+            "gen_ai.evaluation.explanation": "Response matches expected text.",
+            "eval.equals.latency_ms": 0.0031669915188103914
+          }
+        }
+      ]
+    }
+  ]
+}

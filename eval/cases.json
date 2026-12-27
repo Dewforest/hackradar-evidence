@@ -1,0 +1,18 @@
+[
+  {"id":"F1", "event":"future", "title":"Solo builder · conflicting tool policy", "expected":"fit", "conflict":"tool", "part":"register", "deadline":"2027-01-01T02:29:00+08:00"},
+  {"id":"F2", "event":"future", "title":"Five people exceed the four-person cap", "team":5, "expected":"large", "conflict":"tool", "part":"register"},
+  {"id":"F3", "event":"future", "title":"At the registration cutoff · new entrant", "now":"2027-01-01T02:29:00+08:00", "expected":"late", "conflict":"tool", "part":"register"},
+  {"id":"F4", "event":"future", "title":"Same instant · already registered", "now":"2027-01-01T02:29:00+08:00", "registered":true, "expected":"fit", "conflict":"tool", "part":"submit", "deadline":"2027-01-08T02:29:00+08:00"},
+  {"id":"F5", "event":"future", "title":"Only four hours budgeted", "hours":4, "expected":"tight", "conflict":"tool", "part":"register"},
+  {"id":"S1", "event":"sentry", "title":"Exactly six hours remain", "now":"2026-12-28T09:59:00+08:00", "expected":"fit", "part":"submit", "deadline":"2026-12-28T15:59:00+08:00"},
+  {"id":"S2", "event":"sentry", "title":"One minute short of the estimate", "now":"2026-12-28T10:00:00+08:00", "expected":"tight", "part":"submit"},
+  {"id":"S3", "event":"sentry", "title":"At the submission cutoff", "now":"2026-12-28T15:59:00+08:00", "expected":"closed", "part":"submit"},
+  {"id":"S4", "event":"sentry", "title":"No evidence attached · injected fault", "remove_sources":true, "expected":"check", "part":"submit"},
+  {"id":"G1", "event":"sglang", "title":"One person needs two teammates", "expected":"team", "conflict":"date", "part":"register", "deadline":"2027-01-04T16:00:00+08:00"},
+  {"id":"G2", "event":"sglang", "title":"Three people · one date could not be verified", "team":3, "expected":"check", "conflict":"date", "part":"register"},
+  {"id":"G3", "event":"sglang", "title":"Between the conflicting cutoffs", "team":3, "now":"2027-01-04T18:00:00+08:00", "expected":"window", "conflict":"date", "part":"register"},
+  {"id":"G4", "event":"sglang", "title":"Both registration windows have ended", "team":3, "now":"2027-01-05T00:00:00+08:00", "expected":"late", "conflict":"date", "part":"register"},
+  {"id":"V1", "event":"virtax", "title":"KVM host missing", "expected":"kvm", "part":"submit", "deadline":"2027-01-03T06:59:00+08:00"},
+  {"id":"V2", "event":"virtax", "title":"Same profile with a KVM host", "kvm":true, "expected":"fit", "part":"submit"},
+  {"id":"W1", "event":"web", "title":"Rules page unavailable · HTTP 403", "expected":"check", "part":"submit", "deadline":"2027-01-12T00:00:00+08:00"}
+]
