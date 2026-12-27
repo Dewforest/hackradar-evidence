@@ -2,7 +2,7 @@
 
 **Can I enter this hackathon before I spend my weekend building?** Paste the rules, follow each finding back to its source, and see which deadline or missing condition matters for your team.
 
-[Try the interactive checker](https://dewforest.github.io/hackradar-evidence/?lang=en#check) · [Watch the demo](https://dewforest.github.io/hackradar-evidence/HackRadar.mp4) · [Inspect the intake trace](https://dewforest.github.io/hackradar-evidence/eval/intake-report.html#P6) · [Submission](SUBMISSION.md) · [中文](使用说明.md)
+[Try the interactive checker](https://dewforest.github.io/hackradar-evidence/?lang=en#check) · [Watch the demo](https://dewforest.github.io/hackradar-evidence/HackRadar.mp4) · [Inspect the intake trace](https://dewforest.github.io/hackradar-evidence/eval/intake-report.html#P6) · [Read the six slides](https://dewforest.github.io/hackradar-evidence/HackRadar.pdf) · [Submission](SUBMISSION.md) · [中文](使用说明.md)
 
 ![HackRadar compares three public sources and asks the participant to verify the conditions](preview.jpg)
 
