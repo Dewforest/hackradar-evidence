@@ -14,6 +14,8 @@ HackRadar turns public rules into a decision that a participant can check. Start
 
 Try **Beyond the Prompt** in the sample menu. Switch between **Rules only** and **Restore AI**. The recorded AI review catches both the age floor and a prize-specific residency condition. Missing dates still block a recommendation. The video also shows a fresh, approved Codex CLI call from a blank event.
 
+For an independent check, open **Simulation · Time conflict**. In source S2, change the hour from 01 to 00. Both deadlines now refer to the same instant. The team-size warning remains until you change the profile from one person to two. This works directly on the public site. To ask the model about new excerpts, use the [local setup](https://github.com/Dewforest/hackradar-evidence#run-live).
+
 ## How we prevent unsupported claims
 
 Every AI quote must match its own source verbatim. A separate parser calculates timestamps and compares instants across time zones. An unfamiliar deadline role needs human confirmation. Conflicts, unsupported model claims and missing cutoffs hold the decision. Editing the input clears the prior review. A positive result covers the supplied conditions, so the participant still checks the full organizer terms.
