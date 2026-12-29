@@ -170,6 +170,28 @@ def refresh():
     return snapshot
 
 
+def omega_review(request):
+    if not isinstance(request, dict) or request.get("reader") not in ("rules", "codex"):
+        raise ValueError("Choose a reader.")
+    if request["reader"] == "codex" and request.get("consent") is not True:
+        raise ValueError("Confirm that these excerpts may be sent to Codex.")
+    if not isinstance(request.get("pause"), bool) or not isinstance(
+        request.get("brief"), dict
+    ):
+        raise TypeError("Supply a review and a pause setting.")
+    # Fixed executable and entrypoint. Only JSON crosses stdin. The checker validates
+    # the brief before a model or the local checkpoint store can see it.
+    process = subprocess.run(
+        ["node", "omega/bridge.mjs"],
+        cwd=ROOT,
+        input=json.dumps(request).encode(),
+        capture_output=True,
+        check=True,
+        timeout=860,
+    )
+    return json.loads(process.stdout)
+
+
 def serve(port, launch, daily):
     lock = threading.Lock()
     assets = {
@@ -182,6 +204,10 @@ def serve(port, launch, daily):
         "examples.js": "text/javascript",
         "recording.js": "text/javascript",
         "intake.js": "text/javascript",
+        "omega/trial.js": "text/javascript",
+        "stages.js": "text/javascript",
+        "omega/evidence/first.json": "application/json",
+        "omega/evidence/continued.json": "application/json",
         "check.js": "text/javascript",
         "check.css": "text/css",
         "eval/report.html": "text/html",
@@ -217,7 +243,8 @@ def serve(port, launch, daily):
                 self.headers.get("Host") != host
                 or self.headers.get("Origin") != origin
                 or self.headers.get("X-Radar") != "1"
-                or self.path not in ("/refresh", "/plan", "/review", "/research")
+                or self.path
+                not in ("/refresh", "/plan", "/review", "/research", "/omega")
             ):
                 return self.send_error(403)
             if not lock.acquire(blocking=False):
@@ -232,7 +259,9 @@ def serve(port, launch, daily):
                     if not 0 < size <= 50000:
                         return self.send_error(400)
                     profile = json.loads(self.rfile.read(size))
-                    if self.path == "/research":
+                    if self.path == "/omega":
+                        result = omega_review(profile)
+                    elif self.path == "/research":
                         sources = profile["sources"]
                         if not (
                             isinstance(sources, list)

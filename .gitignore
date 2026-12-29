@@ -7,3 +7,5 @@ __pycache__/
 .env.*
 *.tmp
 .ruff_cache/
+omega/node_modules/
+omega/.runs/

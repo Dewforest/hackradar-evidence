@@ -1,0 +1,16 @@
+Node 25.1.0, @future-agi/omega-core 1.7.0, Codex CLI. Synthetic input.
+
+Process 1 · node omega/review.mjs --ai --pause-after 1 omega/notice.json
+Reading source 1
+Saved source 1 of 3
+Paused. Repeat the command without --pause-after to continue.
+
+Process 2 · node omega/review.mjs --ai omega/notice.json
+Saved source 1 of 3
+Reading source 2
+Saved source 2 of 3
+Reading source 3
+Saved source 3 of 3
+
+Process 3 · node omega/review.mjs --ai omega/notice.json
+No progress messages. Its JSON was byte-identical to process 2.

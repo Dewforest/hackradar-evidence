@@ -1,0 +1,11 @@
+{
+  "name": "hackradar-omega",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": { "test": "node --test review.test.mjs" },
+  "dependencies": {
+    "@future-agi/omega-core": "1.7.0"
+  }
+}

@@ -163,10 +163,10 @@ globalThis.RuleAgent = (() => {
     return rows
   }
 
-  function inspect(sources, profile, opts) {
+  function extract(sources, claims) {
     const rows = sources.flatMap(scan),
       rejected = []
-    for (const candidate of opts.claims || []) {
+    for (const candidate of claims || []) {
       const { field, source, quote, question } = candidate
       const text = sources[source - 1]?.text
       if (
@@ -216,6 +216,10 @@ globalThis.RuleAgent = (() => {
         rejected.push({ field, source, reason: 'role' })
       }
     }
+    return { rows, rejected }
+  }
+
+  function decide(sources, { rows, rejected }, profile, opts) {
     const matches = (key) => rows.filter((r) => r.field === key)
     const values = (key) => [
       ...new Set(
@@ -270,5 +274,9 @@ globalThis.RuleAgent = (() => {
       gap: decision.gap,
     }
   }
-  return { inspect, instant }
+  function inspect(sources, profile, opts) {
+    return decide(sources, extract(sources, opts.claims), profile, opts)
+  }
+
+  return { inspect, extract, decide, instant }
 })()

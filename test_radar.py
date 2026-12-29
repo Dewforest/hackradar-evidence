@@ -140,6 +140,23 @@ class LoopbackTests(unittest.TestCase):
             error.exception.close()
             self.assertEqual(error.exception.code, 400)
 
+    def test_checkpoint_requires_explicit_reader_and_consent(self):
+        for request in [
+            {"reader": "codex", "pause": True, "brief": {}},
+            {"reader": "codex", "consent": "false", "brief": {}, "pause": True},
+            {"reader": "unknown", "brief": {}, "pause": False},
+            {"reader": "rules", "brief": "file", "pause": True},
+        ]:
+            req = Request(
+                self.base + "/omega",
+                data=json.dumps(request).encode(),
+                headers={"Origin": self.base, "X-Radar": "1"},
+            )
+            with self.assertRaises(HTTPError) as error:
+                urlopen(req, timeout=3)
+            error.exception.close()
+            self.assertEqual(error.exception.code, 400)
+
     def test_origin_and_invalid_event_rejected_before_model_call(self):
         for origin, status in [("https://example.org", 403), (self.base, 400)]:
             req = Request(

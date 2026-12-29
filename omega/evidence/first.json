@@ -1,0 +1,28 @@
+{
+  "status": "paused",
+  "threadId": "2bfd762bfb6ab2d46deb8c7578f71345c4d3acc2d2e6fa9dfb7fff70f2735b27",
+  "source": 1,
+  "total": 3,
+  "verified": {
+    "rows": [
+      {
+        "source": 1,
+        "field": "team",
+        "quote": "Solo only.",
+        "value": [
+          1,
+          1
+        ],
+        "model": true
+      },
+      {
+        "source": 1,
+        "field": "register",
+        "quote": "Registration closes on Jan 6, 2027 at 16:00 UTC.",
+        "value": "2027-01-06T16:00:00.000Z",
+        "model": true
+      }
+    ],
+    "rejected": []
+  }
+}

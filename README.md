@@ -8,6 +8,8 @@
 
 ## Try it in one minute
 
+**[Resume a paused review](https://dewforest.github.io/hackradar-evidence/?lang=en&run=omega#check)** to see what happens when two workshop notices disagree. The first reader process stopped after one source. Select **Resume recording**, then click the conflicting times to inspect the exact text. **Run details** links both saved results. This example replays a real Future AGI Omega and Codex run on fictional input. To test a fresh case or restart the process yourself, see the [Omega instructions](omega/README.md).
+
 Open [index.html](index.html) in a browser and choose **Rule check**. The static app runs from disk. It includes saved examples and accepts new excerpts without an account.
 
 1. **Trace a deadline.** On FrontierOR, click **Submit** in Evidence. The original sentence is selected. The signup and submission cutoffs are a month apart. Check the age, prize track and team-formation prompts for a fictional qualifying profile. Toggle **Registered** to change the next action.
@@ -15,7 +17,7 @@ Open [index.html](index.html) in a browser and choose **Rule check**. The static
 3. **Break a rule.** Load **Simulation · Time conflict**. In S2, change the hour from 01 to 00. The two sign-up times now map to the same instant. Change the solo profile to two people to resolve the remaining team-size issue.
 4. **Bring a new event.** Select **New event**, or choose **Check** on a Discover lead. Paste public text from up to four sources, optionally add HTTPS links, and enter your own build estimate. Export the findings as JSON or save the excerpts in this browser.
 
-Example decisions use a labelled clock fixed at December 27, 2026, 20:00 in Beijing. Select the clock to switch to today. New events and reopened personal checks use the live clock. Displayed deadlines use UTC+8. The input year and time zone matter.
+Sample decisions use a labelled demo clock. The Omega example starts on December 29, 2026. The other samples start on December 27. Select the clock to switch to today. New events and reopened personal checks use the live clock. Displayed deadlines use UTC+8. The input year and time zone matter.
 
 ## Run live
 
